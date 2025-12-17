@@ -1,0 +1,1001 @@
+user_id,role,age,gender,budget_min,budget_max,smoking,pets_allowed,sleep_habits,city,latitude,longitude,university,industry,verification_level
+usr_0000,student,21,non-binary,848,1318,True,True,night_owl,Boston,42.383299394181144,-71.04903415158029,NYU,,basic
+usr_0001,professional,28,non-binary,1121,1635,True,True,night_owl,New York,40.66860836121682,-73.9693823854225,,Marketing,basic
+usr_0002,professional,25,female,1663,2093,False,False,night_owl,Boston,42.31215844942958,-71.0119090147838,,Education,premium
+usr_0003,student,21,female,913,1406,False,False,night_owl,New York,40.662877876584105,-73.95677884407088,UC Berkeley,,basic
+usr_0004,professional,22,female,1459,2072,False,False,flexible,San Francisco,37.777375643163225,-122.42620549813579,,Marketing,basic
+usr_0005,student,18,non-binary,974,1232,False,False,flexible,Austin,30.257186097171523,-97.78843343367863,Stanford,,basic
+usr_0006,student,21,female,963,1433,True,True,early_bird,New York,40.70840699842171,-73.9774824038607,Boston University,,basic
+usr_0007,professional,24,non-binary,1566,2109,False,False,night_owl,Austin,30.276441456886204,-97.788454958728,,Healthcare,basic
+usr_0008,professional,24,male,1646,1966,False,False,night_owl,Boston,42.355149925196955,-71.10757350388401,,Marketing,basic
+usr_0009,professional,30,male,1315,1628,False,False,flexible,Boston,42.390939734811646,-71.07843862308266,,Healthcare,basic
+usr_0010,student,22,male,885,1176,False,False,night_owl,Boston,42.35411524937396,-71.09669617651552,Stanford,,premium
+usr_0011,professional,29,male,1034,1539,False,False,early_bird,Boston,42.349206060757325,-71.0906763912212,,Healthcare,basic
+usr_0012,professional,25,male,1001,1690,False,False,flexible,San Francisco,37.745694166286825,-122.412629967218,,Healthcare,basic
+usr_0013,professional,23,non-binary,1729,2072,True,True,night_owl,Boston,42.40404989415642,-71.01941726495723,,Finance,premium
+usr_0014,student,21,non-binary,689,1184,False,False,early_bird,Austin,30.301653384867816,-97.71836798898626,Stanford,,basic
+usr_0015,student,22,female,779,1195,False,False,early_bird,Austin,30.245293450968738,-97.73883039168417,NYU,,premium
+usr_0016,student,18,non-binary,656,870,False,False,flexible,Austin,30.2337266939063,-97.79153635932587,Stanford,,basic
+usr_0017,student,18,male,843,1171,False,True,flexible,Boston,42.32997156815342,-71.10834778828763,Boston University,,premium
+usr_0018,student,20,male,998,1278,False,False,night_owl,Austin,30.288334195274864,-97.71408244594687,UT Austin,,basic
+usr_0019,student,20,male,760,1190,False,False,night_owl,San Francisco,37.7900077025502,-122.37790403244561,NYU,,basic
+usr_0020,professional,30,non-binary,1779,2111,False,True,flexible,San Francisco,37.731255835028605,-122.43830176782843,,Finance,basic
+usr_0021,professional,29,male,1098,1569,False,False,early_bird,San Francisco,37.78865574713552,-122.38067872574236,,Marketing,premium
+usr_0022,student,18,male,726,1026,False,True,flexible,Boston,42.40727120953891,-71.02400861757339,Stanford,,basic
+usr_0023,student,22,non-binary,717,1171,False,True,night_owl,New York,40.68840683227614,-74.05195664104616,UT Austin,,basic
+usr_0024,student,19,male,541,919,False,False,flexible,Boston,42.313242918568676,-71.04525895887362,Stanford,,premium
+usr_0025,professional,25,female,1095,1782,False,True,night_owl,San Francisco,37.815656647392615,-122.44447077708512,,Healthcare,premium
+usr_0026,professional,25,non-binary,1524,1983,False,True,flexible,New York,40.72268654664885,-73.98652150669604,,Tech,premium
+usr_0027,professional,23,male,1681,2025,False,True,night_owl,Boston,42.33966336858377,-71.09835057401696,,Marketing,premium
+usr_0028,professional,25,male,1797,2427,False,False,night_owl,San Francisco,37.75733450210053,-122.45719120452993,,Marketing,basic
+usr_0029,student,18,female,730,1119,False,False,night_owl,Boston,42.32110519245277,-71.0861064837458,UC Berkeley,,premium
+usr_0030,student,18,female,615,1047,False,False,night_owl,San Francisco,37.7553781258158,-122.4529344146857,NYU,,premium
+usr_0031,professional,30,female,1317,1781,False,False,flexible,San Francisco,37.79414360328903,-122.44245876662015,,Finance,basic
+usr_0032,student,20,male,873,1232,False,False,flexible,New York,40.71467906217434,-73.98569810411048,UT Austin,,basic
+usr_0033,professional,22,male,1496,1847,False,False,night_owl,New York,40.68748760628386,-73.98636957271601,,Marketing,basic
+usr_0034,student,20,non-binary,612,912,False,False,night_owl,San Francisco,37.75338404943775,-122.46571130526455,NYU,,basic
+usr_0035,student,18,non-binary,501,830,False,False,flexible,Austin,30.258303701331823,-97.78979492670994,UT Austin,,basic
+usr_0036,professional,22,male,1384,1809,False,True,flexible,Austin,30.23168948720912,-97.74415472397224,,Education,premium
+usr_0037,student,21,non-binary,938,1340,False,False,night_owl,New York,40.69976544560614,-74.03178400617226,Stanford,,basic
+usr_0038,professional,27,male,1279,1903,True,True,night_owl,Boston,42.373330583059364,-71.0455470289239,,Healthcare,premium
+usr_0039,professional,22,non-binary,1200,1623,False,False,flexible,New York,40.71361987767407,-73.98641871932091,,Marketing,premium
+usr_0040,student,20,female,647,1098,False,True,night_owl,New York,40.73055643618423,-74.05434121710721,Stanford,,basic
+usr_0041,professional,24,female,1510,1956,False,False,night_owl,Austin,30.252066598729172,-97.78348234489086,,Marketing,premium
+usr_0042,student,18,male,916,1243,True,False,early_bird,New York,40.71457513505275,-73.97222898940927,NYU,,premium
+usr_0043,professional,30,male,1472,1922,False,False,flexible,San Francisco,37.77904479738276,-122.39982156006549,,Marketing,basic
+usr_0044,student,21,female,643,954,False,False,night_owl,New York,40.718320081159945,-74.0030349421644,UT Austin,,basic
+usr_0045,student,19,non-binary,884,1337,True,True,night_owl,Austin,30.306921575795332,-97.70305819428367,Boston University,,basic
+usr_0046,student,20,male,508,940,False,False,early_bird,Boston,42.345020957461266,-71.03630443211297,Boston University,,basic
+usr_0047,professional,24,male,1403,1854,True,False,early_bird,San Francisco,37.76535081271222,-122.3806229901239,,Finance,premium
+usr_0048,student,21,female,574,886,False,True,early_bird,Boston,42.32626287140946,-71.01904458114728,Boston University,,premium
+usr_0049,professional,25,female,1253,1779,False,False,night_owl,New York,40.70002827665618,-73.96198665575422,,Finance,premium
+usr_0050,professional,30,non-binary,1337,1830,False,False,early_bird,Austin,30.28638951976927,-97.72790387404974,,Marketing,premium
+usr_0051,professional,30,male,1160,1527,False,True,early_bird,Boston,42.33382490874968,-71.07636003018406,,Marketing,premium
+usr_0052,student,21,female,883,1217,False,True,early_bird,San Francisco,37.796993992425215,-122.43859392081475,Stanford,,basic
+usr_0053,student,21,male,942,1163,False,False,night_owl,Boston,42.33449896433791,-71.01159894452475,UT Austin,,premium
+usr_0054,professional,24,non-binary,1437,2000,False,False,night_owl,Austin,30.280313862599726,-97.71361886964583,,Marketing,premium
+usr_0055,professional,22,non-binary,1283,1949,False,False,flexible,Boston,42.35935176938189,-71.08937570122019,,Finance,premium
+usr_0056,professional,24,female,1515,1849,False,False,flexible,Austin,30.29405540143063,-97.78873962282455,,Education,basic
+usr_0057,professional,26,female,1517,1915,False,False,flexible,Austin,30.29197187738974,-97.6977928152976,,Education,premium
+usr_0058,student,22,non-binary,996,1376,False,False,flexible,Boston,42.36732924691709,-71.01086684162838,NYU,,premium
+usr_0059,professional,25,male,1190,1742,True,False,night_owl,Austin,30.255709772860193,-97.70798633284831,,Finance,basic
+usr_0060,student,20,non-binary,627,844,True,False,flexible,New York,40.71848012624584,-73.96238452258392,UC Berkeley,,premium
+usr_0061,student,19,male,822,1195,False,True,early_bird,Boston,42.31981764937708,-71.04739927733007,Boston University,,basic
+usr_0062,professional,27,male,1662,2088,False,False,flexible,San Francisco,37.77673296523638,-122.3816626928072,,Tech,basic
+usr_0063,professional,22,non-binary,1103,1795,True,False,flexible,Austin,30.28744840839871,-97.75715088487803,,Education,premium
+usr_0064,professional,28,non-binary,1537,2191,False,False,early_bird,San Francisco,37.75052069435945,-122.40824862891343,,Healthcare,basic
+usr_0065,professional,28,male,1035,1507,False,False,flexible,Boston,42.32952739535121,-71.10180590830001,,Healthcare,premium
+usr_0066,professional,24,male,1470,1912,False,True,flexible,New York,40.700358295263996,-74.04660180601591,,Finance,basic
+usr_0067,professional,28,non-binary,1050,1502,False,False,night_owl,San Francisco,37.74040416167278,-122.37121591116895,,Education,premium
+usr_0068,professional,27,non-binary,1313,1670,False,True,early_bird,San Francisco,37.72795002499391,-122.46566518112508,,Marketing,basic
+usr_0069,professional,27,female,1782,2135,False,False,early_bird,San Francisco,37.77860824271967,-122.43673487582039,,Education,basic
+usr_0070,student,22,female,559,866,False,False,early_bird,Austin,30.279489047581897,-97.78456525350062,UC Berkeley,,basic
+usr_0071,student,22,male,979,1225,False,False,early_bird,New York,40.73275122107672,-74.04216469075823,NYU,,premium
+usr_0072,professional,23,female,1635,2040,False,True,early_bird,Boston,42.342395647294126,-71.02938138052312,,Education,premium
+usr_0073,professional,24,male,1603,1960,False,False,early_bird,Austin,30.225045638134226,-97.79056492565846,,Tech,premium
+usr_0074,student,22,male,817,1295,False,True,flexible,New York,40.705631447494014,-73.98715000992347,NYU,,basic
+usr_0075,student,18,non-binary,557,878,False,False,night_owl,Boston,42.32574370426711,-71.08387571018353,UC Berkeley,,basic
+usr_0076,student,18,male,987,1423,False,True,early_bird,Boston,42.3380933896946,-71.01341347193367,Stanford,,basic
+usr_0077,professional,28,male,1703,2071,True,True,early_bird,San Francisco,37.78607207462344,-122.42743999375722,,Education,basic
+usr_0078,student,21,female,653,996,True,False,flexible,New York,40.678664644764254,-74.04398353521944,Stanford,,basic
+usr_0079,professional,26,female,1046,1439,False,True,flexible,Austin,30.302746058401098,-97.722734214062,,Tech,premium
+usr_0080,student,21,non-binary,899,1316,False,True,early_bird,Boston,42.38643644230039,-71.02820870229492,UC Berkeley,,basic
+usr_0081,professional,25,female,1288,1841,False,False,early_bird,San Francisco,37.7682851649238,-122.42954952656027,,Education,premium
+usr_0082,student,19,female,745,1044,False,True,early_bird,Boston,42.31463040097721,-71.07143873853735,UC Berkeley,,premium
+usr_0083,student,19,female,646,941,False,True,early_bird,Boston,42.39574898411883,-71.0430306368381,UT Austin,,premium
+usr_0084,professional,25,male,1015,1594,False,False,early_bird,New York,40.75718916045608,-73.96157484028748,,Marketing,basic
+usr_0085,student,21,male,883,1242,False,False,night_owl,San Francisco,37.8189230241425,-122.4118525822124,UC Berkeley,,premium
+usr_0086,student,19,female,662,894,False,False,night_owl,Austin,30.26302528904915,-97.7385383210684,Stanford,,premium
+usr_0087,professional,26,female,1267,1889,False,False,early_bird,Austin,30.299242684377127,-97.72795152281422,,Education,premium
+usr_0088,professional,23,male,1252,1793,False,False,early_bird,New York,40.73110067734164,-74.04888113515398,,Marketing,basic
+usr_0089,student,22,female,909,1198,False,True,flexible,Austin,30.251262456946424,-97.7670305471764,NYU,,basic
+usr_0090,student,21,male,813,1126,False,True,flexible,Boston,42.37299428467799,-71.0211527986473,UT Austin,,basic
+usr_0091,professional,25,female,1728,2304,False,True,early_bird,New York,40.75955805515203,-74.00120281167518,,Tech,premium
+usr_0092,professional,26,male,1456,1947,False,True,night_owl,Austin,30.27479245752581,-97.71993522447003,,Education,basic
+usr_0093,professional,25,non-binary,1095,1546,False,False,flexible,New York,40.74951166072098,-73.99981333078563,,Finance,basic
+usr_0094,professional,22,non-binary,1694,2006,True,True,flexible,San Francisco,37.79889087604474,-122.4455763847596,,Marketing,basic
+usr_0095,professional,22,non-binary,1061,1444,False,False,flexible,San Francisco,37.80754574661078,-122.43739503989694,,Healthcare,basic
+usr_0096,student,20,male,518,894,False,True,night_owl,Austin,30.222548529674736,-97.69724585031167,NYU,,basic
+usr_0097,student,20,female,575,1039,False,True,early_bird,San Francisco,37.75683136375904,-122.37439380329492,Stanford,,premium
+usr_0098,student,21,female,838,1181,False,False,flexible,San Francisco,37.769744552197835,-122.4400789228302,NYU,,basic
+usr_0099,student,18,male,935,1187,False,False,flexible,Boston,42.389257904372585,-71.02993818572054,UT Austin,,basic
+usr_0100,student,22,female,680,921,False,True,flexible,Austin,30.31462482085344,-97.69350687579697,UC Berkeley,,basic
+usr_0101,professional,26,non-binary,1162,1676,False,False,flexible,San Francisco,37.7794915770165,-122.39881685161212,,Education,basic
+usr_0102,student,21,male,508,781,False,False,flexible,Austin,30.300896387423737,-97.70641312946891,NYU,,basic
+usr_0103,student,22,non-binary,667,1036,False,False,early_bird,New York,40.70246516019542,-73.96681030912232,Boston University,,premium
+usr_0104,professional,23,female,1516,1844,False,True,flexible,San Francisco,37.73338377140852,-122.37073604214987,,Education,basic
+usr_0105,professional,22,non-binary,1341,1785,False,True,night_owl,Boston,42.40482485773839,-71.01029989361771,,Healthcare,premium
+usr_0106,professional,25,female,1069,1620,False,False,flexible,New York,40.67115007166987,-73.97828530840725,,Education,basic
+usr_0107,professional,27,female,1166,1556,False,False,early_bird,New York,40.68767241544303,-74.02297474709809,,Marketing,premium
+usr_0108,student,20,female,672,1012,False,True,early_bird,San Francisco,37.765420208678144,-122.41225269747949,NYU,,basic
+usr_0109,student,21,non-binary,975,1175,False,False,flexible,San Francisco,37.793003942709696,-122.44564935287075,NYU,,basic
+usr_0110,student,18,male,690,1006,False,True,night_owl,San Francisco,37.821222253944065,-122.46818455253101,NYU,,basic
+usr_0111,professional,26,female,1079,1752,False,False,night_owl,San Francisco,37.81736433302236,-122.37748842847213,,Healthcare,premium
+usr_0112,professional,25,non-binary,1226,1672,False,True,flexible,Boston,42.40703025356191,-71.05659021558299,,Education,basic
+usr_0113,student,18,male,804,1017,False,True,early_bird,Austin,30.246649394683942,-97.69351686249706,Stanford,,premium
+usr_0114,professional,27,non-binary,1258,1701,False,False,flexible,San Francisco,37.7986100705843,-122.37787456583308,,Finance,premium
+usr_0115,professional,29,male,1357,1812,False,False,flexible,San Francisco,37.7584660064797,-122.45243200961043,,Education,premium
+usr_0116,student,21,non-binary,589,924,False,True,early_bird,New York,40.698135222802605,-73.99763438881492,UT Austin,,premium
+usr_0117,professional,26,male,1040,1567,False,False,flexible,Boston,42.40872107444796,-71.03908382859802,,Education,basic
+usr_0118,professional,22,male,1200,1711,False,False,early_bird,New York,40.72307818820233,-74.02890423574848,,Marketing,premium
+usr_0119,student,22,female,545,779,False,False,night_owl,New York,40.74505372429232,-73.96102000867081,UC Berkeley,,premium
+usr_0120,professional,26,non-binary,1449,1758,False,False,flexible,San Francisco,37.8181728483354,-122.38279361104996,,Healthcare,premium
+usr_0121,student,22,female,504,822,False,True,flexible,Austin,30.258325511658537,-97.71533977162647,Boston University,,basic
+usr_0122,student,19,male,723,1161,False,False,night_owl,San Francisco,37.73994168911035,-122.40998692846479,Boston University,,premium
+usr_0123,student,18,male,841,1323,False,True,early_bird,Austin,30.274108146916575,-97.786748817041,UC Berkeley,,basic
+usr_0124,professional,30,non-binary,1098,1782,False,False,night_owl,Boston,42.3114671964827,-71.10136409396475,,Tech,premium
+usr_0125,student,21,female,964,1360,False,False,night_owl,San Francisco,37.82487176732862,-122.3697363162926,UT Austin,,premium
+usr_0126,student,22,female,522,774,False,False,early_bird,Boston,42.40457657298825,-71.02393526093225,NYU,,premium
+usr_0127,professional,22,female,1084,1461,False,False,early_bird,San Francisco,37.74540453285066,-122.44425575604882,,Healthcare,basic
+usr_0128,professional,25,non-binary,1445,2113,True,True,early_bird,Austin,30.292899913217223,-97.78841035322088,,Healthcare,basic
+usr_0129,professional,29,female,1550,2003,False,False,flexible,New York,40.71261651866459,-74.0083789303211,,Marketing,premium
+usr_0130,student,20,non-binary,878,1345,False,True,flexible,Boston,42.39173857352131,-71.01210262345602,Stanford,,premium
+usr_0131,student,20,male,812,1123,False,False,flexible,New York,40.71080459670185,-74.01394642213349,UT Austin,,premium
+usr_0132,professional,26,male,1577,1951,False,True,early_bird,Austin,30.23849641615089,-97.77946285244133,,Education,basic
+usr_0133,student,21,female,725,1218,False,False,early_bird,Austin,30.27800878495419,-97.72943556783777,Boston University,,premium
+usr_0134,professional,24,male,1446,2053,False,True,night_owl,San Francisco,37.779644630689916,-122.42430895525838,,Tech,basic
+usr_0135,professional,28,female,1105,1455,False,False,early_bird,New York,40.73256418714935,-73.97635282243262,,Education,basic
+usr_0136,student,19,non-binary,683,1155,False,False,flexible,Austin,30.243024438829895,-97.74718642437617,Stanford,,premium
+usr_0137,professional,23,non-binary,1773,2125,True,True,night_owl,Austin,30.25194134082254,-97.77218692089215,,Marketing,basic
+usr_0138,student,20,male,739,1049,False,False,flexible,Austin,30.230087972191065,-97.78029541610422,UC Berkeley,,basic
+usr_0139,student,20,non-binary,873,1080,False,True,early_bird,New York,40.68080672723493,-73.98634985337729,NYU,,basic
+usr_0140,student,18,female,694,1088,False,True,flexible,San Francisco,37.77642360548642,-122.37208896507299,Stanford,,basic
+usr_0141,student,22,female,621,871,False,False,early_bird,New York,40.66688686162665,-74.03910649369278,UT Austin,,basic
+usr_0142,professional,27,male,1404,2029,False,False,night_owl,Austin,30.229263587110058,-97.74702212319673,,Marketing,premium
+usr_0143,professional,23,male,1077,1594,False,False,early_bird,New York,40.73183948286294,-74.0520687860159,,Finance,basic
+usr_0144,professional,30,non-binary,1046,1466,False,True,flexible,Boston,42.37887847170961,-71.05773429864527,,Tech,basic
+usr_0145,student,20,male,818,1065,False,True,night_owl,New York,40.66890779598549,-74.02831223518528,UT Austin,,basic
+usr_0146,professional,22,male,1007,1419,False,True,night_owl,Boston,42.369827808225544,-71.01027430041331,,Tech,premium
+usr_0147,professional,29,non-binary,1725,2038,True,True,night_owl,San Francisco,37.786725477153034,-122.43250863604302,,Marketing,basic
+usr_0148,student,19,non-binary,864,1217,False,False,flexible,New York,40.66646832028906,-74.0307563055656,UC Berkeley,,basic
+usr_0149,student,20,male,610,1047,False,False,flexible,Austin,30.292161623200858,-97.79005278472664,UC Berkeley,,basic
+usr_0150,professional,23,male,1505,2098,False,False,night_owl,San Francisco,37.77816172664551,-122.44515294963652,,Education,basic
+usr_0151,professional,30,female,1630,1957,False,True,early_bird,Austin,30.21920711977777,-97.76089208344168,,Education,premium
+usr_0152,professional,28,male,1085,1510,True,False,flexible,Boston,42.32207621318193,-71.01984727192601,,Education,premium
+usr_0153,professional,25,female,1024,1391,False,False,early_bird,New York,40.69831043032793,-73.99111771597084,,Healthcare,premium
+usr_0154,professional,23,male,1110,1637,False,True,early_bird,New York,40.71651065418185,-73.99731588819792,,Tech,basic
+usr_0155,professional,29,non-binary,1368,1903,True,False,night_owl,New York,40.67555803027956,-74.02762240942013,,Marketing,premium
+usr_0156,student,21,female,781,1206,False,False,early_bird,New York,40.68723531554647,-74.0061752302151,UT Austin,,premium
+usr_0157,student,22,female,876,1364,False,True,flexible,San Francisco,37.72565343631341,-122.44686672022874,Boston University,,basic
+usr_0158,professional,27,non-binary,1502,1913,True,True,night_owl,San Francisco,37.74096813732596,-122.45074329759487,,Marketing,basic
+usr_0159,professional,29,male,1136,1682,True,True,early_bird,Austin,30.22236354778745,-97.79127575185716,,Healthcare,basic
+usr_0160,student,22,female,535,957,False,False,night_owl,New York,40.752461026297404,-73.99840015821944,NYU,,basic
+usr_0161,professional,25,male,1645,2062,False,True,early_bird,Austin,30.242990282704493,-97.77601124126099,,Marketing,basic
+usr_0162,student,20,non-binary,561,954,False,False,flexible,New York,40.71847628930139,-73.99883873105301,UT Austin,,premium
+usr_0163,professional,24,female,1172,1771,False,False,early_bird,Boston,42.33060775601495,-71.01210059334957,,Marketing,basic
+usr_0164,professional,25,male,1786,2297,True,False,flexible,San Francisco,37.775661037868446,-122.44515902675849,,Marketing,premium
+usr_0165,student,18,male,589,930,False,False,night_owl,Boston,42.33896305532403,-71.05077617785773,UT Austin,,basic
+usr_0166,professional,25,female,1258,1718,False,True,early_bird,San Francisco,37.761823048150994,-122.42397320277809,,Finance,basic
+usr_0167,student,22,female,906,1243,False,False,early_bird,New York,40.76179602323899,-74.02376461550253,UC Berkeley,,basic
+usr_0168,student,19,non-binary,583,883,False,True,early_bird,San Francisco,37.72517108994143,-122.45773039358583,Stanford,,premium
+usr_0169,professional,29,non-binary,1549,1942,False,False,early_bird,Boston,42.32076992501135,-71.02382725399835,,Marketing,premium
+usr_0170,professional,23,non-binary,1333,2005,True,False,night_owl,San Francisco,37.79798674752037,-122.37556595431789,,Marketing,premium
+usr_0171,student,21,male,982,1216,False,True,early_bird,Boston,42.40274494235897,-71.03674034492487,UT Austin,,basic
+usr_0172,student,21,male,819,1285,False,True,early_bird,Austin,30.296726731185988,-97.77293726799522,Boston University,,basic
+usr_0173,student,20,female,712,1076,False,True,night_owl,New York,40.744257472023136,-73.98948027793038,Boston University,,premium
+usr_0174,professional,25,female,1600,2136,False,False,flexible,Austin,30.276030667579505,-97.72480179365829,,Healthcare,basic
+usr_0175,student,20,female,624,846,False,False,early_bird,New York,40.70667446753883,-73.9982513729094,UT Austin,,basic
+usr_0176,professional,22,female,1224,1832,False,True,early_bird,New York,40.75344721109646,-73.9935762004086,,Tech,premium
+usr_0177,student,20,non-binary,697,1030,False,False,flexible,Boston,42.34338157859125,-71.03584508631907,UT Austin,,premium
+usr_0178,student,19,male,947,1161,False,False,early_bird,New York,40.75066291153735,-74.0064576373596,Stanford,,basic
+usr_0179,student,20,female,919,1275,False,False,flexible,Boston,42.32526748797328,-71.07772779322043,UT Austin,,premium
+usr_0180,professional,26,female,1410,1998,False,True,flexible,New York,40.66615324347358,-73.99901103151286,,Healthcare,basic
+usr_0181,student,19,non-binary,504,826,False,True,early_bird,Boston,42.385563529186015,-71.09860839692558,UT Austin,,basic
+usr_0182,student,22,female,658,1085,False,True,flexible,San Francisco,37.77060002192817,-122.40900421279275,Boston University,,basic
+usr_0183,professional,29,male,1260,1716,False,True,night_owl,New York,40.685725139523264,-73.9837747431607,,Education,premium
+usr_0184,professional,23,male,1410,1804,False,False,early_bird,San Francisco,37.78474427012053,-122.4128491652677,,Finance,basic
+usr_0185,student,19,non-binary,798,1280,True,False,night_owl,New York,40.697369599350395,-74.03784022831985,UT Austin,,basic
+usr_0186,professional,29,female,1549,1982,False,True,flexible,Boston,42.35018514167637,-71.06269941963558,,Education,basic
+usr_0187,professional,29,non-binary,1209,1619,False,True,early_bird,Austin,30.28980955860624,-97.73380370947412,,Education,basic
+usr_0188,student,21,female,855,1187,False,False,early_bird,Boston,42.40234993811773,-71.03817613656865,UT Austin,,premium
+usr_0189,professional,22,female,1603,2189,False,False,early_bird,Boston,42.37077150463829,-71.06648693286975,,Finance,basic
+usr_0190,student,22,female,961,1456,False,False,flexible,New York,40.746843963198046,-73.96493138017443,Stanford,,basic
+usr_0191,student,18,male,801,1101,False,True,flexible,Boston,42.40858411989623,-71.0250101913554,UC Berkeley,,basic
+usr_0192,professional,27,male,1000,1618,False,False,early_bird,New York,40.69394442640456,-74.03326043791229,,Education,premium
+usr_0193,professional,26,male,1430,2038,False,True,night_owl,Austin,30.25071972416459,-97.71281465514019,,Tech,premium
+usr_0194,student,22,non-binary,653,1143,True,False,early_bird,Boston,42.3499168693591,-71.0551604397062,UC Berkeley,,premium
+usr_0195,student,20,male,793,1202,False,True,night_owl,Boston,42.35818369780891,-71.01705452750606,Stanford,,premium
+usr_0196,professional,24,male,1181,1632,False,True,night_owl,San Francisco,37.78266319540916,-122.4528486682572,,Marketing,premium
+usr_0197,student,22,non-binary,843,1203,False,False,flexible,New York,40.69903938991167,-73.99794116497219,Stanford,,basic
+usr_0198,student,19,male,655,903,False,True,early_bird,Boston,42.32790359668698,-71.01279296825305,Stanford,,premium
+usr_0199,student,18,male,647,964,False,True,flexible,New York,40.74886320178908,-74.00249302810663,UC Berkeley,,premium
+usr_0200,professional,29,male,1560,2186,False,True,night_owl,Austin,30.276738501732,-97.78639235226116,,Tech,premium
+usr_0201,student,20,non-binary,878,1288,False,False,early_bird,Boston,42.34503869990493,-71.06207681715586,NYU,,premium
+usr_0202,professional,22,male,1428,2013,False,True,flexible,San Francisco,37.808556481329234,-122.41065463957659,,Education,basic
+usr_0203,student,18,male,577,951,False,False,night_owl,Austin,30.26996477301448,-97.73965441087428,Boston University,,basic
+usr_0204,student,18,non-binary,613,1034,False,True,early_bird,San Francisco,37.780864033130825,-122.45387597540693,UT Austin,,basic
+usr_0205,student,18,female,763,1017,False,False,night_owl,Austin,30.311811546213363,-97.75576906837202,UT Austin,,basic
+usr_0206,professional,24,non-binary,1161,1840,False,False,early_bird,Austin,30.29727497714861,-97.6952068564384,,Finance,premium
+usr_0207,professional,23,female,1390,2038,False,False,early_bird,New York,40.703598449536486,-74.00082774047407,,Education,basic
+usr_0208,student,20,female,971,1425,False,True,night_owl,Austin,30.219171053775437,-97.78268914180154,UT Austin,,premium
+usr_0209,professional,26,female,1578,1928,False,False,early_bird,New York,40.728074610785185,-74.03218172189533,,Healthcare,premium
+usr_0210,student,19,non-binary,790,1085,True,False,early_bird,Boston,42.40897287819555,-71.0485802597823,NYU,,basic
+usr_0211,professional,25,non-binary,1499,1963,True,True,flexible,Austin,30.231308184877772,-97.75246076917264,,Healthcare,premium
+usr_0212,student,19,non-binary,506,968,False,False,early_bird,Austin,30.2907904613196,-97.7082871904533,UC Berkeley,,basic
+usr_0213,student,22,male,902,1137,False,True,flexible,Austin,30.281492556361425,-97.72270538648614,Boston University,,basic
+usr_0214,student,18,non-binary,802,1198,False,True,flexible,New York,40.696981735169786,-74.03005765665687,UT Austin,,premium
+usr_0215,professional,23,male,1706,2124,False,False,flexible,San Francisco,37.75170636408229,-122.40698510921509,,Finance,basic
+usr_0216,student,18,non-binary,725,977,False,False,early_bird,New York,40.692246575954194,-73.96115466930378,UT Austin,,premium
+usr_0217,student,21,non-binary,779,1059,False,True,early_bird,Boston,42.39694679758979,-71.06015688017504,Boston University,,premium
+usr_0218,student,18,female,869,1183,True,True,night_owl,Boston,42.3613457655882,-71.03473130557713,UC Berkeley,,basic
+usr_0219,professional,23,female,1236,1816,False,False,night_owl,New York,40.68858876854332,-74.04206439259272,,Tech,premium
+usr_0220,professional,25,non-binary,1665,1993,False,False,flexible,New York,40.67996792858483,-74.02876926734807,,Finance,premium
+usr_0221,student,20,male,825,1170,False,False,early_bird,Boston,42.36306616786551,-71.02739455715975,Stanford,,basic
+usr_0222,professional,30,male,1033,1349,False,False,night_owl,Boston,42.35062480880277,-71.059153510602,,Healthcare,basic
+usr_0223,professional,28,male,1628,2289,False,True,flexible,Austin,30.231201853866043,-97.76673161973653,,Tech,premium
+usr_0224,professional,27,non-binary,1730,2197,True,True,flexible,New York,40.68787306605616,-73.99269019366426,,Marketing,basic
+usr_0225,student,22,male,954,1326,False,False,flexible,Austin,30.301010696317828,-97.7526618498451,Stanford,,basic
+usr_0226,student,19,non-binary,545,808,True,False,flexible,Austin,30.252587137656125,-97.69723728226867,Boston University,,premium
+usr_0227,student,18,non-binary,806,1186,False,False,early_bird,Austin,30.27751521094664,-97.76856508903187,UC Berkeley,,basic
+usr_0228,professional,26,female,1778,2373,False,True,night_owl,Boston,42.35381933963573,-71.0173486322708,,Education,premium
+usr_0229,professional,28,male,1743,2269,False,False,early_bird,Austin,30.312130679705774,-97.75343506269479,,Healthcare,premium
+usr_0230,professional,29,female,1757,2125,False,True,night_owl,San Francisco,37.77327549419324,-122.44240887776078,,Tech,premium
+usr_0231,student,21,female,966,1392,True,True,early_bird,San Francisco,37.809052966031004,-122.38475921506854,Boston University,,basic
+usr_0232,professional,23,female,1200,1653,False,True,flexible,San Francisco,37.77232373087004,-122.43496162679557,,Education,premium
+usr_0233,student,18,male,628,1044,True,True,early_bird,Boston,42.3805925549689,-71.04907139417318,Boston University,,premium
+usr_0234,student,18,male,538,1028,False,False,flexible,San Francisco,37.80681023176742,-122.3894584121031,UT Austin,,basic
+usr_0235,professional,24,female,1477,1878,True,True,early_bird,San Francisco,37.78392306668691,-122.43330261030599,,Healthcare,basic
+usr_0236,student,21,non-binary,942,1158,False,True,flexible,Austin,30.31222373538208,-97.7484994227042,NYU,,premium
+usr_0237,professional,29,female,1338,1901,False,True,flexible,New York,40.72669493853343,-73.98009641544611,,Finance,basic
+usr_0238,professional,26,non-binary,1373,1870,False,True,early_bird,Boston,42.408157680018,-71.0185636187364,,Finance,premium
+usr_0239,student,21,male,642,900,True,True,early_bird,San Francisco,37.823666800799664,-122.37499406603133,Stanford,,premium
+usr_0240,student,19,non-binary,515,913,False,False,night_owl,San Francisco,37.82483534995659,-122.41381934185628,Stanford,,premium
+usr_0241,professional,27,female,1249,1939,False,False,early_bird,Austin,30.22059459785858,-97.72335797327531,,Education,basic
+usr_0242,professional,30,female,1687,2314,False,False,flexible,Austin,30.314305824516534,-97.69867335108866,,Tech,premium
+usr_0243,student,19,male,722,1024,False,False,night_owl,San Francisco,37.728600763471555,-122.40977301215179,Boston University,,basic
+usr_0244,student,20,female,607,994,False,False,early_bird,Boston,42.358206188384415,-71.02040016434766,UC Berkeley,,basic
+usr_0245,professional,29,non-binary,1182,1845,False,False,night_owl,Boston,42.36734277594335,-71.0285023020599,,Marketing,basic
+usr_0246,professional,25,non-binary,1348,2044,False,False,early_bird,Austin,30.2797891376437,-97.70450222517638,,Finance,premium
+usr_0247,professional,23,male,1310,1836,False,False,flexible,Austin,30.30420988739009,-97.79097305891496,,Marketing,premium
+usr_0248,student,22,female,640,1113,False,True,early_bird,Austin,30.31110676985129,-97.71322167642263,Boston University,,premium
+usr_0249,professional,28,non-binary,1028,1645,False,False,flexible,Austin,30.26518756203039,-97.73034945367816,,Healthcare,basic
+usr_0250,professional,29,female,1747,2285,False,True,early_bird,Boston,42.349928738397566,-71.09973006648885,,Healthcare,basic
+usr_0251,student,21,non-binary,888,1152,False,False,early_bird,San Francisco,37.74877771457683,-122.45835258868685,Boston University,,basic
+usr_0252,professional,29,male,1669,2292,False,False,night_owl,New York,40.734355331523425,-73.99708914655291,,Marketing,basic
+usr_0253,student,18,female,936,1208,False,False,flexible,Boston,42.32104675986791,-71.06973698594597,NYU,,basic
+usr_0254,professional,25,female,1139,1625,False,True,night_owl,New York,40.75779611839502,-73.97736549855844,,Marketing,basic
+usr_0255,professional,27,male,1439,2057,False,True,early_bird,Austin,30.31167320222914,-97.74635984887502,,Healthcare,basic
+usr_0256,student,22,male,725,1077,False,False,night_owl,Boston,42.38443528228937,-71.10240135905171,UC Berkeley,,basic
+usr_0257,professional,29,female,1659,2307,False,True,flexible,Austin,30.282164664899234,-97.73232632051212,,Tech,basic
+usr_0258,student,22,female,865,1171,False,True,early_bird,San Francisco,37.74255280320055,-122.44735137909298,Boston University,,premium
+usr_0259,student,18,male,758,1219,False,True,flexible,San Francisco,37.80497696871299,-122.40642220770039,UT Austin,,basic
+usr_0260,professional,28,female,1688,1996,False,False,night_owl,Boston,42.40287522831952,-71.00940921773535,,Marketing,premium
+usr_0261,professional,24,male,1689,2326,True,False,night_owl,Boston,42.37970206180538,-71.093510409366,,Education,premium
+usr_0262,student,20,female,985,1453,False,True,early_bird,Austin,30.23958176148226,-97.73940255771066,UT Austin,,basic
+usr_0263,professional,30,female,1579,2276,False,True,night_owl,San Francisco,37.810912681641796,-122.42365679022262,,Healthcare,basic
+usr_0264,professional,29,male,1322,1744,False,False,early_bird,Austin,30.23015149212828,-97.7042251920131,,Marketing,basic
+usr_0265,student,18,non-binary,725,1094,False,False,flexible,Austin,30.298151607472487,-97.7275758019361,UC Berkeley,,premium
+usr_0266,student,22,non-binary,894,1319,False,False,flexible,New York,40.70364532130707,-74.01873114829877,Stanford,,premium
+usr_0267,professional,29,male,1250,1938,True,False,night_owl,Boston,42.31497835816732,-71.05563974805992,,Marketing,basic
+usr_0268,professional,26,male,1315,1790,False,False,flexible,Boston,42.37842587636596,-71.10128691405096,,Marketing,premium
+usr_0269,professional,22,non-binary,1113,1452,False,False,flexible,San Francisco,37.81319062691375,-122.41779209795564,,Education,basic
+usr_0270,professional,24,non-binary,1697,2319,False,True,night_owl,San Francisco,37.759680920790224,-122.40159838474409,,Healthcare,basic
+usr_0271,student,20,male,960,1396,False,True,early_bird,New York,40.73619099189537,-74.00387396878196,Stanford,,basic
+usr_0272,professional,29,female,1091,1743,True,False,night_owl,San Francisco,37.740634065970255,-122.45335998946699,,Healthcare,premium
+usr_0273,professional,30,male,1692,2161,False,False,flexible,Boston,42.32068340938286,-71.03900092619604,,Healthcare,basic
+usr_0274,professional,28,female,1132,1666,False,False,night_owl,New York,40.75893152881849,-74.009452999123,,Tech,premium
+usr_0275,professional,28,female,1425,2118,False,False,night_owl,San Francisco,37.806894691740816,-122.44653748384751,,Healthcare,basic
+usr_0276,student,19,male,855,1312,False,False,night_owl,New York,40.74601341779577,-74.00525322662392,UC Berkeley,,basic
+usr_0277,student,19,female,723,935,True,False,early_bird,New York,40.724492691837575,-73.95788138219726,Boston University,,basic
+usr_0278,professional,22,male,1359,1881,False,True,night_owl,Boston,42.34776953619868,-71.10799275953472,,Marketing,premium
+usr_0279,professional,24,non-binary,1325,1698,False,False,early_bird,Boston,42.35332407838926,-71.02488784972587,,Healthcare,basic
+usr_0280,student,21,male,559,980,False,True,flexible,Boston,42.38546988340506,-71.03001930181291,UC Berkeley,,premium
+usr_0281,professional,25,male,1483,2024,False,False,flexible,Austin,30.311929788825633,-97.77646224130677,,Education,premium
+usr_0282,professional,27,non-binary,1400,2093,False,False,early_bird,Boston,42.357457388843514,-71.10310795394412,,Finance,premium
+usr_0283,student,20,female,709,1178,False,False,flexible,San Francisco,37.82224889691774,-122.37251221447143,UC Berkeley,,basic
+usr_0284,student,21,non-binary,750,1176,False,True,night_owl,San Francisco,37.78433958592286,-122.43103877395943,UT Austin,,basic
+usr_0285,student,22,non-binary,894,1126,True,True,flexible,New York,40.695161021914956,-74.00713568095954,NYU,,basic
+usr_0286,student,20,male,958,1215,False,False,early_bird,Austin,30.217302947984564,-97.77720617167232,NYU,,basic
+usr_0287,student,19,non-binary,784,987,False,False,night_owl,Boston,42.3527181302236,-71.06376129756703,UC Berkeley,,basic
+usr_0288,professional,28,female,1270,1944,False,True,flexible,Austin,30.29979207657999,-97.763262556901,,Healthcare,premium
+usr_0289,professional,23,female,1686,2069,False,False,flexible,San Francisco,37.79035112142812,-122.44207404730018,,Healthcare,basic
+usr_0290,professional,22,non-binary,1381,1916,False,False,night_owl,Boston,42.31323023137475,-71.03577299330263,,Tech,premium
+usr_0291,professional,26,female,1083,1644,False,True,night_owl,San Francisco,37.80090940784381,-122.4251701237619,,Marketing,basic
+usr_0292,professional,22,non-binary,1569,2248,False,False,flexible,San Francisco,37.79734226726141,-122.3948162987969,,Education,basic
+usr_0293,professional,24,non-binary,1792,2371,False,False,early_bird,Boston,42.34695263437238,-71.02246417501603,,Marketing,basic
+usr_0294,student,20,male,571,830,False,True,flexible,New York,40.68135255157031,-73.96913768320444,NYU,,premium
+usr_0295,student,22,non-binary,507,785,True,True,night_owl,San Francisco,37.77026936346053,-122.41636456062717,UT Austin,,basic
+usr_0296,professional,28,non-binary,1386,2034,False,True,flexible,San Francisco,37.73802448776824,-122.46614738205088,,Tech,basic
+usr_0297,professional,24,male,1557,1871,False,True,flexible,San Francisco,37.773052235151255,-122.45766918110375,,Finance,basic
+usr_0298,student,18,male,881,1316,False,False,early_bird,Austin,30.241953995560337,-97.73725873274168,UT Austin,,premium
+usr_0299,professional,30,non-binary,1725,2141,False,False,night_owl,Boston,42.369126393888564,-71.06557532510283,,Healthcare,basic
+usr_0300,student,22,non-binary,708,979,True,True,flexible,San Francisco,37.77135985966358,-122.40135433736407,NYU,,basic
+usr_0301,student,19,non-binary,865,1159,True,False,flexible,Austin,30.289388762792694,-97.72740161424355,Stanford,,basic
+usr_0302,student,18,male,788,1089,False,False,flexible,San Francisco,37.815681865298465,-122.39697146918735,UT Austin,,basic
+usr_0303,professional,24,male,1087,1427,False,False,night_owl,Boston,42.33430450158625,-71.01023374067329,,Healthcare,basic
+usr_0304,student,21,non-binary,647,1007,False,False,early_bird,New York,40.71876486834869,-74.05502291525808,UT Austin,,basic
+usr_0305,student,21,non-binary,852,1053,False,False,flexible,Austin,30.270624220597643,-97.70484665141804,UC Berkeley,,basic
+usr_0306,student,18,male,576,891,False,False,night_owl,New York,40.698580135092826,-74.02379052977807,UC Berkeley,,basic
+usr_0307,professional,27,non-binary,1089,1562,False,False,flexible,San Francisco,37.79421939408227,-122.387255927199,,Healthcare,basic
+usr_0308,professional,28,female,1427,2031,False,False,night_owl,Austin,30.31235499743553,-97.7806780033272,,Marketing,premium
+usr_0309,student,20,male,889,1097,False,False,night_owl,Austin,30.31082122462437,-97.78790287163486,Boston University,,basic
+usr_0310,professional,30,female,1369,1872,False,False,flexible,Boston,42.39719691237461,-71.03749130678675,,Education,premium
+usr_0311,student,21,male,817,1127,True,False,early_bird,Austin,30.29868251137465,-97.78508851536154,UT Austin,,basic
+usr_0312,student,21,male,707,928,False,False,flexible,San Francisco,37.77013182845183,-122.40504223048035,NYU,,basic
+usr_0313,professional,30,female,1699,2360,False,False,early_bird,San Francisco,37.76876072164896,-122.39691734401259,,Tech,premium
+usr_0314,professional,28,non-binary,1523,2219,False,False,flexible,Boston,42.358027892857635,-71.04732579780577,,Marketing,basic
+usr_0315,professional,24,male,1566,2103,False,True,early_bird,San Francisco,37.75858957917711,-122.45118820843112,,Finance,basic
+usr_0316,professional,28,non-binary,1308,1790,False,True,night_owl,Austin,30.221566165770735,-97.77693274558531,,Healthcare,basic
+usr_0317,professional,27,female,1722,2171,False,True,night_owl,Boston,42.34333146253552,-71.05465213642806,,Healthcare,basic
+usr_0318,professional,24,non-binary,1713,2255,False,True,early_bird,San Francisco,37.792922824243135,-122.46218015910208,,Healthcare,premium
+usr_0319,student,18,male,890,1302,False,False,flexible,Boston,42.382816906976636,-71.03462934788,UC Berkeley,,premium
+usr_0320,professional,25,female,1515,2034,False,True,flexible,San Francisco,37.762003876298465,-122.3706350436264,,Marketing,basic
+usr_0321,professional,29,non-binary,1561,2037,False,False,early_bird,New York,40.71419958678087,-73.997194162191,,Marketing,basic
+usr_0322,student,19,female,616,1043,False,False,flexible,San Francisco,37.81224232380817,-122.37932981359887,Boston University,,premium
+usr_0323,student,19,male,742,1127,False,False,early_bird,San Francisco,37.81613633456167,-122.44833378109944,Boston University,,premium
+usr_0324,professional,23,non-binary,1551,1871,False,False,early_bird,New York,40.73611130224153,-74.04284323148727,,Education,premium
+usr_0325,professional,29,female,1099,1638,False,False,flexible,San Francisco,37.785085538366204,-122.40614594667737,,Marketing,basic
+usr_0326,student,19,non-binary,874,1366,True,True,flexible,Austin,30.30263850933696,-97.74387221435519,Boston University,,basic
+usr_0327,professional,27,female,1380,1790,False,True,early_bird,New York,40.72209183998318,-73.99805851006565,,Tech,basic
+usr_0328,student,21,female,629,1059,False,False,flexible,Boston,42.326452387258506,-71.06979184633482,UC Berkeley,,premium
+usr_0329,professional,30,female,1027,1392,False,False,flexible,Boston,42.39589862539227,-71.10799695958704,,Healthcare,basic
+usr_0330,student,18,female,923,1286,False,False,night_owl,New York,40.759782104507856,-74.01062104586164,Boston University,,premium
+usr_0331,professional,24,female,1629,2198,False,True,early_bird,Austin,30.250288936298915,-97.74822224261686,,Education,basic
+usr_0332,professional,30,non-binary,1256,1688,False,True,flexible,New York,40.68767142725876,-73.9942855013396,,Tech,premium
+usr_0333,student,18,non-binary,812,1075,False,True,flexible,Boston,42.346025074791626,-71.07096414100775,Stanford,,basic
+usr_0334,student,20,male,920,1294,False,False,early_bird,Boston,42.37648045276218,-71.06143691242501,UC Berkeley,,basic
+usr_0335,professional,22,female,1631,1974,False,False,night_owl,San Francisco,37.76953686465126,-122.38297838223258,,Marketing,premium
+usr_0336,student,21,non-binary,750,1079,False,True,flexible,New York,40.675097080852964,-74.03288690875723,Stanford,,basic
+usr_0337,student,19,non-binary,784,984,False,True,night_owl,Austin,30.229410991401,-97.74788009717166,UC Berkeley,,premium
+usr_0338,professional,26,non-binary,1058,1682,False,False,early_bird,Austin,30.227530895712402,-97.73463292995574,,Education,basic
+usr_0339,professional,25,male,1692,2233,False,False,flexible,Boston,42.406611869643605,-71.10840600190656,,Healthcare,basic
+usr_0340,professional,23,non-binary,1216,1821,True,True,night_owl,San Francisco,37.822209774807035,-122.41138877703045,,Education,basic
+usr_0341,professional,29,female,1494,1971,False,False,flexible,Boston,42.3443653488121,-71.05567550111736,,Marketing,basic
+usr_0342,professional,28,female,1383,1808,True,True,early_bird,New York,40.69359299415912,-73.98553192372634,,Healthcare,basic
+usr_0343,student,19,female,879,1086,False,True,flexible,San Francisco,37.82189120461073,-122.46000992842106,UC Berkeley,,premium
+usr_0344,professional,29,female,1668,2319,False,True,night_owl,Boston,42.33355612933349,-71.01256531671795,,Healthcare,basic
+usr_0345,student,19,non-binary,692,1010,False,True,early_bird,San Francisco,37.819361421947406,-122.40107519717102,Stanford,,basic
+usr_0346,student,19,female,965,1309,False,False,early_bird,New York,40.745887719134174,-73.96953911640449,UC Berkeley,,basic
+usr_0347,student,18,female,575,1063,False,False,night_owl,Austin,30.277260954254622,-97.69901246436619,NYU,,premium
+usr_0348,professional,26,non-binary,1303,1671,False,True,night_owl,Boston,42.367818523671176,-71.0740426332758,,Finance,premium
+usr_0349,professional,23,non-binary,1703,2065,False,True,night_owl,Boston,42.407817418422134,-71.06820920392771,,Tech,premium
+usr_0350,professional,30,non-binary,1756,2132,False,True,flexible,Austin,30.246068559553063,-97.78218903682342,,Healthcare,premium
+usr_0351,student,19,non-binary,880,1181,True,False,early_bird,New York,40.695503316156326,-73.98924066144365,UT Austin,,basic
+usr_0352,student,19,non-binary,581,1059,False,False,night_owl,San Francisco,37.7684583314813,-122.38761657838249,UC Berkeley,,basic
+usr_0353,professional,29,non-binary,1454,1842,False,True,night_owl,New York,40.69563812278851,-73.99297912516708,,Education,premium
+usr_0354,professional,28,non-binary,1142,1757,False,False,flexible,New York,40.71764997216515,-73.99635145250146,,Tech,premium
+usr_0355,professional,22,female,1290,1691,False,False,early_bird,Boston,42.317419592376844,-71.04855514066186,,Education,basic
+usr_0356,professional,23,female,1776,2078,False,True,flexible,Boston,42.36433636649797,-71.01375214403339,,Marketing,premium
+usr_0357,student,19,female,953,1269,True,False,early_bird,New York,40.74417662883196,-74.04510816581532,NYU,,basic
+usr_0358,professional,26,female,1303,1895,True,False,night_owl,Boston,42.3347069658798,-71.06123045249588,,Healthcare,basic
+usr_0359,student,20,non-binary,931,1151,False,True,early_bird,Boston,42.329677798568355,-71.10814371250218,NYU,,premium
+usr_0360,professional,26,male,1123,1821,False,False,early_bird,New York,40.68714822965763,-73.96329654552036,,Tech,basic
+usr_0361,professional,25,non-binary,1788,2228,True,False,flexible,San Francisco,37.76006226872396,-122.45925791715507,,Tech,basic
+usr_0362,professional,25,male,1372,1723,False,False,early_bird,Boston,42.37710960346109,-71.0159394122578,,Education,basic
+usr_0363,professional,24,male,1647,2090,True,False,night_owl,Austin,30.226162633915493,-97.72133642140913,,Healthcare,premium
+usr_0364,professional,23,non-binary,1588,2019,False,False,night_owl,Boston,42.39241740155957,-71.05665189594838,,Tech,basic
+usr_0365,student,21,male,573,811,False,False,flexible,Boston,42.362616338366706,-71.03799537382775,UC Berkeley,,premium
+usr_0366,student,18,female,925,1422,False,True,night_owl,San Francisco,37.81667524891714,-122.42694725748036,UT Austin,,premium
+usr_0367,student,18,male,671,1043,False,False,night_owl,Austin,30.2805151375594,-97.69795966577934,NYU,,premium
+usr_0368,student,22,male,713,1132,False,True,night_owl,Boston,42.33290797719489,-71.08769551600918,UC Berkeley,,premium
+usr_0369,student,19,male,971,1291,False,False,flexible,New York,40.74678613028667,-73.9659976876602,UT Austin,,premium
+usr_0370,professional,22,male,1153,1799,False,False,early_bird,Boston,42.38815255152439,-71.08141939644518,,Education,basic
+usr_0371,student,20,non-binary,599,858,True,True,night_owl,San Francisco,37.79204246695306,-122.38844700242315,Stanford,,premium
+usr_0372,professional,24,female,1675,2216,False,False,flexible,Boston,42.32539838008286,-71.0853764415198,,Healthcare,basic
+usr_0373,student,21,female,725,1085,False,True,night_owl,Austin,30.23887398000908,-97.78352854444798,UC Berkeley,,basic
+usr_0374,professional,26,male,1654,2113,False,False,night_owl,Boston,42.3738960793316,-71.08321161523543,,Tech,premium
+usr_0375,professional,30,non-binary,1253,1810,False,True,flexible,Boston,42.33755402540002,-71.04919530831043,,Tech,basic
+usr_0376,student,19,male,822,1063,False,True,early_bird,Austin,30.26001996149256,-97.72134022343418,Boston University,,premium
+usr_0377,professional,22,non-binary,1458,2037,False,True,night_owl,Austin,30.23003942894541,-97.78268903506158,,Education,premium
+usr_0378,student,19,non-binary,601,842,False,False,flexible,New York,40.753352479232966,-73.97873772725507,UC Berkeley,,premium
+usr_0379,professional,25,male,1743,2271,True,False,night_owl,Austin,30.306619087466412,-97.77391326752813,,Finance,premium
+usr_0380,student,18,female,878,1147,False,False,night_owl,New York,40.69829963058319,-74.04905761572539,Boston University,,basic
+usr_0381,professional,22,male,1641,1945,False,True,night_owl,San Francisco,37.73189316057095,-122.40538317761718,,Finance,premium
+usr_0382,professional,29,male,1229,1728,False,True,night_owl,Austin,30.282287736904717,-97.73980422134487,,Tech,basic
+usr_0383,student,22,female,557,1015,False,False,early_bird,New York,40.681832486281905,-74.05076611242134,UC Berkeley,,premium
+usr_0384,professional,23,non-binary,1613,2121,True,False,early_bird,Boston,42.40964804907043,-71.06426476488024,,Healthcare,premium
+usr_0385,student,21,male,763,1112,False,False,early_bird,Boston,42.36632968158779,-71.01313747154946,Stanford,,basic
+usr_0386,student,22,male,976,1462,False,True,flexible,Austin,30.292683781994082,-97.77605220618261,NYU,,premium
+usr_0387,professional,30,female,1054,1753,False,False,night_owl,Boston,42.31022366797595,-71.07881468916467,,Marketing,basic
+usr_0388,professional,29,male,1514,1957,False,False,night_owl,Austin,30.2554526280244,-97.78111709979824,,Tech,basic
+usr_0389,professional,24,non-binary,1103,1520,False,True,flexible,New York,40.76204835021584,-73.96329990320757,,Marketing,basic
+usr_0390,student,21,male,820,1140,False,True,flexible,New York,40.72995584436131,-74.04670708556206,UC Berkeley,,basic
+usr_0391,professional,27,female,1455,1985,False,True,early_bird,Austin,30.303668619203354,-97.73225135873402,,Healthcare,premium
+usr_0392,student,21,male,537,962,True,True,flexible,New York,40.66911090330792,-74.04423509715265,Boston University,,basic
+usr_0393,professional,28,female,1113,1649,False,False,flexible,Austin,30.253213640747152,-97.78433572532361,,Finance,premium
+usr_0394,professional,30,male,1448,2078,False,True,night_owl,Austin,30.299728610823287,-97.76512964615286,,Marketing,basic
+usr_0395,professional,25,non-binary,1465,2075,True,False,early_bird,San Francisco,37.74107642113521,-122.39077240432428,,Marketing,basic
+usr_0396,professional,27,male,1315,1715,False,False,night_owl,San Francisco,37.76400427630582,-122.41928470008179,,Education,basic
+usr_0397,professional,22,male,1041,1506,True,False,night_owl,New York,40.74454497084912,-74.01793767065234,,Tech,basic
+usr_0398,student,19,male,657,990,False,True,flexible,New York,40.67692780492755,-74.03480175090978,Stanford,,premium
+usr_0399,student,18,female,898,1260,False,True,flexible,San Francisco,37.74225245149865,-122.39990489110976,Boston University,,basic
+usr_0400,student,19,male,705,1180,True,False,night_owl,San Francisco,37.782204142893086,-122.37612692595238,UC Berkeley,,premium
+usr_0401,professional,23,female,1792,2344,False,True,night_owl,Boston,42.39630144822726,-71.01662428094865,,Healthcare,premium
+usr_0402,student,18,non-binary,609,1046,True,False,night_owl,Austin,30.23468386272604,-97.74284339235365,UC Berkeley,,premium
+usr_0403,professional,30,non-binary,1024,1464,True,True,night_owl,San Francisco,37.761653442229154,-122.46258276906144,,Finance,basic
+usr_0404,student,19,female,951,1175,False,False,early_bird,San Francisco,37.74815513583654,-122.46140346056407,Stanford,,premium
+usr_0405,professional,25,male,1657,2272,False,True,early_bird,Boston,42.39524486375513,-71.10886674938794,,Tech,premium
+usr_0406,professional,23,non-binary,1059,1509,False,False,night_owl,Boston,42.32530248531287,-71.10276503728893,,Tech,basic
+usr_0407,student,20,female,917,1382,False,False,flexible,New York,40.68397553506655,-74.00753984129811,Boston University,,premium
+usr_0408,student,19,non-binary,752,1007,False,False,flexible,Austin,30.246935504823682,-97.75006628224911,Stanford,,basic
+usr_0409,professional,30,male,1098,1546,False,False,flexible,Boston,42.322238493942244,-71.07857248524323,,Education,premium
+usr_0410,professional,24,male,1262,1641,True,True,flexible,Boston,42.379261805556936,-71.04709483257128,,Tech,premium
+usr_0411,professional,25,male,1614,1953,False,True,night_owl,Austin,30.298597026950603,-97.7315780561769,,Finance,premium
+usr_0412,student,21,male,720,1043,True,False,night_owl,New York,40.747601588524944,-73.98356825303233,Stanford,,premium
+usr_0413,professional,26,female,1627,2117,False,False,flexible,New York,40.70777846488213,-74.03653774881792,,Healthcare,premium
+usr_0414,student,20,non-binary,591,804,False,False,early_bird,San Francisco,37.74258871451439,-122.43069212396644,UT Austin,,basic
+usr_0415,professional,26,male,1509,1991,False,False,night_owl,San Francisco,37.766515399817976,-122.42126558483646,,Healthcare,premium
+usr_0416,student,22,male,637,901,False,False,flexible,San Francisco,37.75725003949115,-122.38596966340452,Stanford,,basic
+usr_0417,professional,26,female,1692,2329,False,False,night_owl,New York,40.66926166798441,-74.0517366790713,,Education,basic
+usr_0418,student,18,male,982,1369,False,False,night_owl,New York,40.72740901234625,-74.00606661650214,UT Austin,,premium
+usr_0419,professional,28,male,1628,2209,False,False,early_bird,Austin,30.229919976268743,-97.70663396078595,,Tech,basic
+usr_0420,professional,23,female,1743,2269,False,False,night_owl,San Francisco,37.76248882851458,-122.42995237214299,,Education,premium
+usr_0421,professional,27,male,1553,1873,True,False,flexible,Boston,42.4057222190649,-71.09558549958219,,Finance,premium
+usr_0422,student,18,female,619,947,False,True,night_owl,New York,40.74368834616364,-74.0483583140562,UT Austin,,basic
+usr_0423,student,18,non-binary,509,950,False,False,night_owl,Austin,30.221042634896232,-97.70292380078645,Stanford,,premium
+usr_0424,student,22,male,783,1185,False,False,flexible,San Francisco,37.7744452103461,-122.43076510901517,Boston University,,basic
+usr_0425,professional,27,male,1199,1577,False,True,flexible,Austin,30.306139091612884,-97.74803803432702,,Healthcare,premium
+usr_0426,student,22,male,966,1234,True,False,early_bird,Boston,42.38384337687215,-71.05767780791872,NYU,,premium
+usr_0427,professional,26,male,1007,1639,True,False,flexible,San Francisco,37.728702184823746,-122.39477927425182,,Finance,basic
+usr_0428,student,18,female,608,959,False,True,night_owl,San Francisco,37.72845708670356,-122.41854207105524,NYU,,premium
+usr_0429,professional,29,female,1365,1892,False,False,night_owl,San Francisco,37.759870322974585,-122.39193464688188,,Finance,premium
+usr_0430,professional,28,female,1498,1825,False,True,early_bird,San Francisco,37.76038413602569,-122.42818690697372,,Healthcare,basic
+usr_0431,student,22,non-binary,849,1056,False,False,night_owl,New York,40.689304642832504,-74.05390550389691,UT Austin,,premium
+usr_0432,student,21,non-binary,836,1258,False,False,flexible,San Francisco,37.803148492456394,-122.44661575824568,Stanford,,premium
+usr_0433,student,18,male,949,1197,False,True,flexible,New York,40.688341348468526,-74.029928670008,Stanford,,basic
+usr_0434,professional,30,female,1168,1684,False,False,night_owl,Boston,42.36313021332492,-71.10470487765683,,Finance,basic
+usr_0435,student,19,female,765,1113,False,False,flexible,Boston,42.322623357043284,-71.06146638900937,Stanford,,premium
+usr_0436,student,19,male,873,1341,True,False,flexible,Austin,30.275442265820725,-97.71829268205704,UT Austin,,premium
+usr_0437,professional,23,female,1522,1831,True,True,flexible,New York,40.69662675059945,-73.96319163596739,,Tech,basic
+usr_0438,professional,28,male,1664,2278,False,True,flexible,San Francisco,37.77990919404582,-122.43053472013702,,Marketing,premium
+usr_0439,student,19,female,777,1189,False,True,flexible,San Francisco,37.79249822755864,-122.419795216132,NYU,,premium
+usr_0440,student,18,female,875,1196,True,False,early_bird,Austin,30.29879469389686,-97.70696300036366,NYU,,premium
+usr_0441,professional,22,female,1779,2311,False,False,flexible,New York,40.717201657918274,-73.99239292362702,,Finance,basic
+usr_0442,professional,26,male,1637,2328,False,True,flexible,San Francisco,37.799719190597905,-122.4136186774489,,Marketing,basic
+usr_0443,professional,28,male,1235,1758,False,False,flexible,San Francisco,37.742642876946974,-122.4148973081103,,Marketing,premium
+usr_0444,student,20,male,844,1065,True,False,early_bird,Boston,42.364055622049555,-71.03610528232691,Stanford,,basic
+usr_0445,student,19,male,528,940,False,True,night_owl,Boston,42.38269799099853,-71.0271214670143,NYU,,premium
+usr_0446,professional,24,male,1406,1793,False,True,early_bird,San Francisco,37.759138363603356,-122.42805835507048,,Tech,basic
+usr_0447,professional,26,female,1700,2352,False,False,early_bird,Austin,30.268036054691628,-97.76334515486812,,Healthcare,basic
+usr_0448,student,20,non-binary,522,751,False,True,night_owl,Boston,42.397432291586085,-71.04527086460207,Boston University,,basic
+usr_0449,student,22,non-binary,610,945,False,False,night_owl,New York,40.70895574744198,-74.0550668380173,UC Berkeley,,basic
+usr_0450,student,18,female,863,1323,False,True,early_bird,Austin,30.3053450779675,-97.76530979027511,UT Austin,,premium
+usr_0451,professional,24,male,1223,1842,False,True,early_bird,San Francisco,37.80490709686992,-122.4489964365371,,Marketing,basic
+usr_0452,professional,26,male,1301,1831,False,False,early_bird,Austin,30.27869782403411,-97.724311589012,,Tech,premium
+usr_0453,professional,30,male,1499,1884,False,False,early_bird,Austin,30.302004779113076,-97.70910360197178,,Healthcare,basic
+usr_0454,student,21,non-binary,708,921,False,False,flexible,San Francisco,37.79985454844689,-122.3935323609889,UT Austin,,basic
+usr_0455,student,21,non-binary,574,1016,False,False,early_bird,San Francisco,37.80909703714968,-122.42236809458981,UC Berkeley,,premium
+usr_0456,student,20,non-binary,600,985,False,False,night_owl,Austin,30.254030953050684,-97.74823893690454,Boston University,,premium
+usr_0457,professional,25,female,1535,2061,False,False,flexible,Boston,42.32388228991593,-71.04259579954994,,Healthcare,basic
+usr_0458,student,22,male,701,938,False,False,flexible,Boston,42.32678851178549,-71.09076807200745,UT Austin,,basic
+usr_0459,professional,25,non-binary,1272,1690,False,False,early_bird,Austin,30.304626247061023,-97.74208902875012,,Healthcare,premium
+usr_0460,professional,24,non-binary,1727,2255,False,True,night_owl,New York,40.72079837874281,-73.99985154120405,,Education,basic
+usr_0461,student,21,male,875,1328,False,True,early_bird,San Francisco,37.77355976622438,-122.40946310343371,NYU,,basic
+usr_0462,student,20,male,658,1045,False,False,early_bird,Boston,42.39260494101801,-71.05907443177365,UT Austin,,basic
+usr_0463,professional,24,female,1405,1856,False,False,early_bird,New York,40.69622383186961,-73.97751030228885,,Tech,premium
+usr_0464,student,22,non-binary,914,1305,False,True,night_owl,San Francisco,37.776929657691866,-122.43205374038558,NYU,,basic
+usr_0465,professional,28,non-binary,1112,1594,False,False,early_bird,San Francisco,37.748485759914374,-122.43225779981269,,Tech,basic
+usr_0466,student,18,non-binary,750,1200,False,False,early_bird,Boston,42.386758852397165,-71.03553841699576,NYU,,basic
+usr_0467,student,22,non-binary,660,1057,False,False,early_bird,Boston,42.37371773647082,-71.03033483819198,NYU,,premium
+usr_0468,professional,27,female,1558,1935,False,False,early_bird,Austin,30.291921958774203,-97.71910136133144,,Education,premium
+usr_0469,student,19,male,899,1159,False,False,early_bird,Boston,42.40806467150339,-71.09237058890298,Boston University,,premium
+usr_0470,student,20,male,612,1065,False,False,night_owl,New York,40.721447909218874,-73.98623293724799,Stanford,,basic
+usr_0471,professional,24,non-binary,1756,2090,False,False,early_bird,Austin,30.260165681273893,-97.70582697495153,,Marketing,basic
+usr_0472,student,22,female,819,1067,False,False,night_owl,New York,40.706318039925534,-73.96226467057842,NYU,,premium
+usr_0473,professional,25,female,1581,1970,True,True,flexible,Boston,42.318160151375714,-71.03610606930262,,Finance,basic
+usr_0474,professional,23,non-binary,1640,2219,False,False,early_bird,Boston,42.38305082286524,-71.03234871010088,,Education,basic
+usr_0475,student,21,female,863,1250,False,False,early_bird,Boston,42.349983602970376,-71.01663769419122,Stanford,,basic
+usr_0476,student,18,male,535,947,False,False,night_owl,New York,40.66969580163564,-74.05029452788487,Stanford,,premium
+usr_0477,professional,27,male,1219,1909,False,True,flexible,New York,40.6874978799072,-73.9653745419479,,Tech,premium
+usr_0478,student,19,female,835,1216,False,True,flexible,New York,40.7056886878861,-73.9715210563714,UT Austin,,basic
+usr_0479,professional,27,non-binary,1555,2183,False,True,night_owl,New York,40.71155711936734,-74.05263863998167,,Healthcare,premium
+usr_0480,professional,25,female,1249,1911,False,True,night_owl,New York,40.67672453711176,-74.00275793177248,,Finance,basic
+usr_0481,professional,22,male,1518,1887,False,False,early_bird,New York,40.752783334568726,-74.05381766032245,,Healthcare,premium
+usr_0482,student,20,non-binary,647,989,False,False,early_bird,San Francisco,37.81311356142821,-122.43005521534364,UC Berkeley,,premium
+usr_0483,student,19,non-binary,991,1332,True,False,night_owl,Boston,42.383182096498075,-71.01077029095028,NYU,,premium
+usr_0484,professional,23,non-binary,1580,2010,False,False,night_owl,San Francisco,37.79741557275511,-122.45028092985352,,Healthcare,basic
+usr_0485,student,18,female,902,1262,False,False,early_bird,San Francisco,37.740024682873496,-122.44686830700488,NYU,,basic
+usr_0486,professional,30,female,1326,1711,True,False,flexible,Boston,42.36622227882825,-71.05656090886255,,Healthcare,basic
+usr_0487,student,22,male,560,787,False,False,flexible,San Francisco,37.79718143032085,-122.46263316381,Boston University,,basic
+usr_0488,student,18,female,516,813,False,False,early_bird,Boston,42.31827253457468,-71.06306993584712,NYU,,premium
+usr_0489,student,18,female,829,1033,False,True,flexible,Boston,42.40466981470003,-71.02390246285192,Stanford,,premium
+usr_0490,student,19,female,829,1126,True,False,flexible,San Francisco,37.81109869084043,-122.42338377355115,NYU,,premium
+usr_0491,professional,28,female,1085,1460,True,False,flexible,New York,40.66902731058819,-74.00474973512297,,Tech,premium
+usr_0492,student,21,non-binary,558,895,False,True,night_owl,Austin,30.31500618179735,-97.7137010283632,Stanford,,basic
+usr_0493,professional,22,non-binary,1031,1721,False,True,night_owl,Boston,42.397313570002254,-71.05441522409154,,Education,premium
+usr_0494,professional,25,male,1213,1655,False,True,early_bird,New York,40.683288127415075,-73.9682169921848,,Tech,basic
+usr_0495,professional,27,male,1627,2018,False,False,early_bird,Austin,30.24274933446556,-97.69843620458003,,Tech,basic
+usr_0496,professional,29,non-binary,1057,1640,True,False,flexible,San Francisco,37.802101247631,-122.46668325787743,,Tech,premium
+usr_0497,student,18,non-binary,747,1200,False,False,early_bird,Boston,42.34446631926091,-71.08065691013134,UC Berkeley,,basic
+usr_0498,professional,25,non-binary,1226,1787,True,False,flexible,New York,40.69999326679169,-74.01083031807683,,Education,premium
+usr_0499,student,20,non-binary,677,1073,False,True,flexible,New York,40.759247665390085,-74.03562335408724,Stanford,,premium
+usr_0500,professional,29,female,1507,2103,False,False,night_owl,Boston,42.36785933658812,-71.04544175824496,,Finance,basic
+usr_0501,professional,28,female,1558,2256,False,True,flexible,Boston,42.40160900684071,-71.05559711327538,,Healthcare,premium
+usr_0502,professional,25,non-binary,1453,2020,False,True,early_bird,Austin,30.23380343134162,-97.73175268613608,,Marketing,premium
+usr_0503,student,22,non-binary,758,1240,False,False,early_bird,Austin,30.24489044873778,-97.69474785272848,Boston University,,basic
+usr_0504,professional,22,non-binary,1219,1647,False,False,flexible,San Francisco,37.72823836017864,-122.43303068752438,,Marketing,premium
+usr_0505,professional,26,male,1259,1924,False,False,night_owl,New York,40.67114640849894,-73.96775836315926,,Tech,premium
+usr_0506,student,21,male,894,1109,False,True,night_owl,Austin,30.316041598941208,-97.744564101684,UT Austin,,basic
+usr_0507,professional,26,non-binary,1532,1989,False,False,early_bird,San Francisco,37.788367127325394,-122.45280451047041,,Tech,basic
+usr_0508,professional,27,female,1505,2027,False,False,flexible,Austin,30.282813401802056,-97.78011735510482,,Tech,premium
+usr_0509,professional,26,male,1536,1966,False,False,early_bird,New York,40.71553996221227,-73.98406463776308,,Tech,premium
+usr_0510,professional,23,non-binary,1665,2346,False,False,flexible,Austin,30.25510271262191,-97.69575426100238,,Marketing,basic
+usr_0511,student,21,non-binary,976,1440,False,True,flexible,New York,40.744706351386164,-74.00192062450145,Boston University,,basic
+usr_0512,student,20,non-binary,559,971,False,False,flexible,Austin,30.242632198117832,-97.71117448951286,Boston University,,basic
+usr_0513,professional,26,non-binary,1155,1702,True,False,night_owl,New York,40.67151794678318,-73.98409225526461,,Finance,premium
+usr_0514,student,20,male,679,912,False,False,flexible,Austin,30.251994141158217,-97.74806490210946,UC Berkeley,,premium
+usr_0515,professional,30,female,1278,1753,False,False,flexible,New York,40.72052497307686,-73.98219308766615,,Marketing,basic
+usr_0516,professional,24,female,1288,1799,True,True,night_owl,Austin,30.291129473516477,-97.78246562737442,,Healthcare,premium
+usr_0517,student,20,female,923,1370,False,False,early_bird,New York,40.66976411481624,-74.0385118562824,NYU,,premium
+usr_0518,student,18,female,647,970,False,False,flexible,Boston,42.40927426171679,-71.101632912839,NYU,,premium
+usr_0519,student,20,non-binary,503,996,False,False,early_bird,New York,40.698837781993035,-74.0491494593373,Stanford,,premium
+usr_0520,professional,30,male,1628,2229,False,True,flexible,Boston,42.386024873306084,-71.01853921556531,,Healthcare,basic
+usr_0521,student,18,non-binary,538,989,False,False,flexible,New York,40.7292984903476,-74.0299713142434,NYU,,basic
+usr_0522,student,18,non-binary,633,1083,False,False,night_owl,Boston,42.31011883995566,-71.0919918929644,Stanford,,premium
+usr_0523,student,19,male,875,1120,False,True,early_bird,Austin,30.26323582712019,-97.70664363904773,NYU,,basic
+usr_0524,student,20,female,646,875,False,True,night_owl,Boston,42.390335432915926,-71.06099299368965,UT Austin,,premium
+usr_0525,professional,22,non-binary,1280,1923,False,False,night_owl,San Francisco,37.72761750160909,-122.37277565892931,,Tech,basic
+usr_0526,student,18,female,582,891,False,False,flexible,New York,40.753877016164395,-73.98060380964033,UT Austin,,basic
+usr_0527,professional,30,female,1283,1755,False,True,early_bird,San Francisco,37.821181035707404,-122.39673290079297,,Education,basic
+usr_0528,student,20,non-binary,623,943,False,True,early_bird,Austin,30.245352119841492,-97.70582461604339,Boston University,,premium
+usr_0529,professional,29,male,1436,2052,False,True,flexible,Boston,42.31693409355323,-71.08256842162467,,Tech,basic
+usr_0530,professional,30,female,1319,1779,False,False,early_bird,Boston,42.356976796546455,-71.07877347392399,,Healthcare,basic
+usr_0531,student,20,non-binary,808,1234,False,True,early_bird,Boston,42.33273514943415,-71.03587538529098,NYU,,basic
+usr_0532,student,18,female,695,962,False,False,flexible,San Francisco,37.812623945716226,-122.38167382371738,Stanford,,basic
+usr_0533,student,22,male,609,894,False,True,flexible,San Francisco,37.81413024981397,-122.45086698204713,UT Austin,,premium
+usr_0534,student,22,female,561,918,True,False,night_owl,Austin,30.260118259339635,-97.76632233245117,UC Berkeley,,premium
+usr_0535,professional,23,male,1468,2022,False,True,flexible,Austin,30.283082507014004,-97.76786927501605,,Healthcare,premium
+usr_0536,student,22,male,950,1321,False,False,flexible,San Francisco,37.73639329970596,-122.46001427151766,UT Austin,,premium
+usr_0537,professional,30,male,1323,1657,False,False,early_bird,Austin,30.300128679931674,-97.70520210997176,,Education,basic
+usr_0538,student,18,non-binary,507,782,False,False,night_owl,Boston,42.35654332362256,-71.0951476225183,UT Austin,,basic
+usr_0539,student,20,non-binary,525,817,False,False,flexible,New York,40.67985819115571,-73.96118916798285,Stanford,,premium
+usr_0540,student,21,female,656,1034,False,False,flexible,San Francisco,37.74864334683748,-122.41816362224542,Boston University,,premium
+usr_0541,student,21,female,759,1034,False,False,early_bird,Boston,42.35886670686213,-71.04367757404545,UC Berkeley,,basic
+usr_0542,professional,23,female,1161,1807,False,False,flexible,Boston,42.38445939161766,-71.05827339405047,,Marketing,basic
+usr_0543,student,18,male,709,969,False,False,flexible,Boston,42.35734933550066,-71.10433512544975,UC Berkeley,,premium
+usr_0544,student,20,non-binary,879,1171,False,True,early_bird,Austin,30.26449713460955,-97.73084803042703,Boston University,,basic
+usr_0545,student,20,male,931,1367,False,False,early_bird,San Francisco,37.77232884204313,-122.4103132558729,UC Berkeley,,basic
+usr_0546,professional,27,female,1048,1649,True,False,flexible,Austin,30.222149685349365,-97.7097682928527,,Healthcare,basic
+usr_0547,professional,25,non-binary,1601,2195,False,False,night_owl,Austin,30.29745856795798,-97.73589513566307,,Education,basic
+usr_0548,professional,27,non-binary,1381,1913,False,False,early_bird,San Francisco,37.764601504123725,-122.46069072332043,,Marketing,basic
+usr_0549,student,18,male,516,992,False,True,flexible,Austin,30.25172231428017,-97.74235880612822,Boston University,,basic
+usr_0550,student,18,non-binary,538,929,False,False,night_owl,Boston,42.380325876603166,-71.00961831610009,UC Berkeley,,premium
+usr_0551,student,22,male,626,871,False,False,night_owl,Boston,42.32662039393379,-71.06991276470583,UC Berkeley,,basic
+usr_0552,student,20,male,831,1102,True,False,night_owl,New York,40.75356110025566,-73.98459673555331,Stanford,,basic
+usr_0553,student,21,male,944,1383,False,True,early_bird,New York,40.69247276411041,-73.98415707701812,UT Austin,,basic
+usr_0554,professional,26,non-binary,1519,1971,False,False,early_bird,Boston,42.373740137018345,-71.10378646185579,,Finance,premium
+usr_0555,student,22,female,930,1344,False,False,night_owl,Austin,30.221255873754465,-97.70594022727117,Boston University,,premium
+usr_0556,student,19,male,949,1309,False,True,night_owl,New York,40.708423650895554,-74.0190946978239,Boston University,,premium
+usr_0557,student,20,male,738,1021,False,False,flexible,New York,40.75283212680743,-74.01557602703558,Stanford,,basic
+usr_0558,professional,24,female,1654,1994,False,False,flexible,New York,40.756972571161896,-73.9891427353277,,Education,premium
+usr_0559,student,18,female,701,1166,False,False,early_bird,San Francisco,37.7751153609962,-122.45551286736034,UT Austin,,basic
+usr_0560,student,18,female,876,1114,False,False,night_owl,Austin,30.304569859346632,-97.7207026944534,Stanford,,premium
+usr_0561,student,20,female,616,817,True,False,night_owl,New York,40.71579915229265,-73.97309822674545,Stanford,,basic
+usr_0562,student,19,non-binary,580,1047,False,True,early_bird,New York,40.69230407076542,-74.00739995062024,Boston University,,premium
+usr_0563,professional,26,non-binary,1212,1573,False,False,flexible,Austin,30.27306423964504,-97.75878326468273,,Marketing,premium
+usr_0564,professional,28,non-binary,1407,2000,False,False,flexible,San Francisco,37.80946043629899,-122.40015071733308,,Finance,premium
+usr_0565,professional,23,non-binary,1419,1817,False,True,early_bird,San Francisco,37.732661464473146,-122.41514656314678,,Finance,basic
+usr_0566,student,19,female,529,916,False,False,night_owl,New York,40.685427910821424,-74.01757603798626,Boston University,,premium
+usr_0567,student,20,non-binary,655,1026,False,False,night_owl,New York,40.75446352358412,-74.01290147794867,Boston University,,premium
+usr_0568,professional,29,non-binary,1074,1421,True,True,early_bird,New York,40.66403097030161,-74.01899476653257,,Marketing,basic
+usr_0569,professional,27,male,1611,2290,False,False,flexible,Austin,30.28604050184921,-97.75564471129799,,Marketing,basic
+usr_0570,professional,29,non-binary,1667,1973,False,True,flexible,Austin,30.23145941440819,-97.70409029648162,,Finance,basic
+usr_0571,student,18,male,546,893,False,False,early_bird,Boston,42.344076882715115,-71.05717606182856,NYU,,basic
+usr_0572,professional,23,non-binary,1418,1843,False,True,early_bird,San Francisco,37.78449888421835,-122.45927400853849,,Marketing,basic
+usr_0573,student,22,female,891,1266,False,True,night_owl,Austin,30.238989255425498,-97.69429640338444,Stanford,,premium
+usr_0574,professional,22,female,1030,1717,False,False,early_bird,San Francisco,37.74163597331386,-122.37219747435034,,Marketing,basic
+usr_0575,student,20,non-binary,566,840,False,True,night_owl,Austin,30.230778904706394,-97.78316977972463,UT Austin,,basic
+usr_0576,professional,27,non-binary,1362,1895,False,False,flexible,Austin,30.25674342679929,-97.76177937389298,,Education,premium
+usr_0577,professional,26,female,1541,1962,False,False,early_bird,San Francisco,37.73651389602006,-122.37380811710446,,Marketing,basic
+usr_0578,student,22,female,534,820,False,True,night_owl,Boston,42.35451277131658,-71.00941420269406,UT Austin,,premium
+usr_0579,student,18,male,868,1352,False,True,early_bird,New York,40.69164054378187,-73.95988645145924,UC Berkeley,,premium
+usr_0580,student,21,female,900,1208,False,True,flexible,Austin,30.314274215367725,-97.71574611084654,Boston University,,basic
+usr_0581,student,22,male,664,1025,False,True,early_bird,Boston,42.32693369559192,-71.08420925733324,Boston University,,basic
+usr_0582,professional,28,non-binary,1553,2206,False,True,night_owl,San Francisco,37.75083348973171,-122.4499376163295,,Marketing,basic
+usr_0583,student,18,female,840,1060,False,True,early_bird,San Francisco,37.821541738586646,-122.413629117375,Stanford,,premium
+usr_0584,student,20,male,884,1175,False,False,early_bird,San Francisco,37.78319844261646,-122.36942861958441,Boston University,,basic
+usr_0585,professional,23,female,1138,1710,False,False,flexible,Austin,30.29065779231214,-97.76305106143995,,Education,basic
+usr_0586,student,18,female,651,1100,False,False,flexible,New York,40.708944551188736,-73.98291819712882,NYU,,basic
+usr_0587,student,21,male,504,848,False,False,early_bird,Boston,42.38118847166823,-71.01820571911651,Stanford,,premium
+usr_0588,professional,26,male,1266,1875,False,False,early_bird,Boston,42.36343866287654,-71.02190308403523,,Education,premium
+usr_0589,professional,26,non-binary,1757,2451,False,True,early_bird,Austin,30.272132247940316,-97.78732589481308,,Education,basic
+usr_0590,student,21,female,924,1169,False,False,night_owl,Austin,30.220646125942498,-97.69613922731519,Boston University,,premium
+usr_0591,student,20,female,646,999,True,False,night_owl,San Francisco,37.82299873781627,-122.42105925640269,NYU,,basic
+usr_0592,professional,27,female,1694,2243,True,False,flexible,Austin,30.266341817752856,-97.74085558545946,,Education,premium
+usr_0593,student,20,non-binary,702,1093,False,False,night_owl,Boston,42.35933254800012,-71.05117209707669,UT Austin,,premium
+usr_0594,student,20,female,936,1354,False,True,early_bird,Austin,30.25795842085738,-97.71034810778937,Stanford,,premium
+usr_0595,student,21,female,890,1252,False,True,flexible,Boston,42.33014745155284,-71.09797357896903,Stanford,,basic
+usr_0596,professional,25,non-binary,1336,2004,False,False,flexible,San Francisco,37.75474349123619,-122.44536176113004,,Tech,premium
+usr_0597,professional,27,male,1322,1946,False,False,night_owl,Austin,30.268243248900422,-97.73044074889067,,Education,premium
+usr_0598,student,19,female,979,1200,False,True,early_bird,Austin,30.285972204243055,-97.72082930423018,UT Austin,,premium
+usr_0599,professional,27,male,1319,1744,False,False,flexible,San Francisco,37.789347027712104,-122.38742021950152,,Education,basic
+usr_0600,student,18,female,651,885,True,True,early_bird,New York,40.683870496386724,-73.96025519809619,Boston University,,basic
+usr_0601,student,20,non-binary,518,981,True,False,early_bird,New York,40.762264864156,-74.04701878457172,NYU,,premium
+usr_0602,student,20,male,564,1055,True,False,night_owl,San Francisco,37.80831445970007,-122.39535238680465,UT Austin,,basic
+usr_0603,professional,26,non-binary,1140,1671,False,True,flexible,Boston,42.403809102845884,-71.026707336406,,Tech,basic
+usr_0604,professional,30,non-binary,1126,1682,False,True,early_bird,San Francisco,37.80949214396777,-122.40803958857624,,Marketing,premium
+usr_0605,professional,29,non-binary,1534,2098,True,False,flexible,Boston,42.38241494864646,-71.08086655392084,,Marketing,premium
+usr_0606,professional,25,male,1413,2070,False,False,early_bird,Austin,30.24781373408796,-97.73818696637228,,Education,basic
+usr_0607,professional,23,non-binary,1044,1404,False,False,night_owl,Austin,30.22729411999775,-97.70620557477208,,Tech,basic
+usr_0608,student,19,male,923,1267,False,False,night_owl,San Francisco,37.77496242680704,-122.38994844555093,UC Berkeley,,premium
+usr_0609,professional,27,non-binary,1187,1808,False,False,night_owl,Austin,30.22449018353679,-97.75281267173673,,Finance,premium
+usr_0610,professional,23,female,1294,1985,False,True,flexible,San Francisco,37.754151509107075,-122.45416704105354,,Education,basic
+usr_0611,student,20,female,617,1037,False,True,flexible,Austin,30.27552574924561,-97.7088769253656,UT Austin,,premium
+usr_0612,student,18,female,732,1089,False,True,early_bird,New York,40.760698111517485,-73.99565069039566,UC Berkeley,,premium
+usr_0613,professional,26,female,1786,2398,False,True,night_owl,New York,40.73876114286998,-74.03721571474622,,Finance,basic
+usr_0614,professional,28,male,1022,1353,True,False,night_owl,Boston,42.35503497420397,-71.05031352115465,,Tech,basic
+usr_0615,professional,29,female,1565,1916,False,False,early_bird,Austin,30.28090908370809,-97.74047215396618,,Education,basic
+usr_0616,student,19,non-binary,911,1163,False,False,night_owl,Austin,30.29759585075525,-97.7378499032592,UC Berkeley,,basic
+usr_0617,professional,25,non-binary,1204,1562,False,False,early_bird,San Francisco,37.80243461504032,-122.44225906195533,,Tech,basic
+usr_0618,student,19,non-binary,837,1284,False,False,night_owl,New York,40.72575576968917,-74.05056679651771,Boston University,,premium
+usr_0619,student,21,male,548,826,False,False,early_bird,San Francisco,37.735174825245245,-122.45049604752724,UT Austin,,premium
+usr_0620,student,22,male,653,1126,False,False,night_owl,Austin,30.24481695578209,-97.72240235125443,UC Berkeley,,premium
+usr_0621,professional,28,female,1087,1692,False,False,night_owl,New York,40.709496799996366,-74.02196292536942,,Finance,premium
+usr_0622,student,21,male,876,1232,False,True,night_owl,San Francisco,37.817988737206086,-122.38672853400689,Boston University,,basic
+usr_0623,professional,24,male,1136,1597,False,True,night_owl,Boston,42.341434791758516,-71.03000675282239,,Finance,premium
+usr_0624,professional,24,non-binary,1140,1522,False,False,flexible,New York,40.75379431438544,-74.01826819460368,,Tech,premium
+usr_0625,student,21,non-binary,678,1063,False,False,night_owl,San Francisco,37.72912917492227,-122.41293709490027,Boston University,,premium
+usr_0626,professional,30,non-binary,1631,2324,False,False,night_owl,New York,40.67671158488911,-74.03057686162514,,Education,premium
+usr_0627,student,20,non-binary,512,812,False,True,flexible,San Francisco,37.82150475051287,-122.39329622097492,Stanford,,premium
+usr_0628,professional,22,non-binary,1451,2031,False,True,early_bird,Austin,30.247005220863944,-97.78256350777491,,Education,premium
+usr_0629,student,20,female,710,1049,True,True,early_bird,Austin,30.31714662482156,-97.78261919350024,Stanford,,premium
+usr_0630,student,21,non-binary,540,885,False,False,flexible,Boston,42.373542414528664,-71.03182193817361,NYU,,premium
+usr_0631,student,18,non-binary,879,1091,False,True,flexible,San Francisco,37.76655044319039,-122.38718201131836,Boston University,,premium
+usr_0632,student,19,non-binary,515,851,False,True,flexible,Austin,30.282935348217013,-97.7458718195837,NYU,,basic
+usr_0633,student,18,female,599,907,True,False,night_owl,New York,40.73820230349284,-74.05240613250784,Boston University,,basic
+usr_0634,student,18,male,715,1178,True,False,early_bird,San Francisco,37.79006397604773,-122.39554025418677,Stanford,,premium
+usr_0635,professional,27,female,1148,1475,False,False,night_owl,Boston,42.38142068832826,-71.08897847251059,,Education,basic
+usr_0636,student,21,non-binary,520,971,False,False,early_bird,Austin,30.221500695186695,-97.7264133339449,NYU,,premium
+usr_0637,student,18,male,617,870,False,False,night_owl,Boston,42.361686190271236,-71.0821407323272,Stanford,,basic
+usr_0638,student,22,non-binary,573,818,False,True,flexible,Boston,42.33428888835542,-71.01779312972326,Stanford,,basic
+usr_0639,professional,23,male,1397,1834,False,False,flexible,Austin,30.220342182151125,-97.71947995749392,,Education,premium
+usr_0640,student,18,female,767,1148,False,False,flexible,Austin,30.243867519666196,-97.7206143500685,Boston University,,premium
+usr_0641,professional,30,non-binary,1739,2416,False,False,early_bird,San Francisco,37.77680322801296,-122.4016457732541,,Education,premium
+usr_0642,student,21,female,618,973,False,True,flexible,Austin,30.24392526297936,-97.77111946511768,UT Austin,,premium
+usr_0643,professional,27,female,1692,2161,True,True,early_bird,New York,40.73981582117571,-73.97528444626352,,Marketing,basic
+usr_0644,student,19,male,920,1253,False,True,early_bird,New York,40.70635076254722,-74.02279006346069,UT Austin,,basic
+usr_0645,student,18,male,532,786,False,True,early_bird,Austin,30.268996052771257,-97.75829044068317,Stanford,,basic
+usr_0646,professional,26,female,1483,1917,False,True,early_bird,Boston,42.39802551148464,-71.04134199080497,,Tech,premium
+usr_0647,student,20,male,763,1187,False,False,flexible,New York,40.72341465649335,-74.02688557522148,Stanford,,premium
+usr_0648,professional,27,male,1058,1489,True,True,early_bird,Austin,30.307145521254608,-97.7220864568202,,Education,premium
+usr_0649,student,22,non-binary,597,1022,False,False,night_owl,San Francisco,37.773307706971025,-122.39465555934032,NYU,,premium
+usr_0650,student,21,non-binary,717,920,False,False,early_bird,Boston,42.40587898009883,-71.01462756809059,Boston University,,basic
+usr_0651,professional,26,female,1607,2237,False,False,flexible,New York,40.75907683502532,-74.04843949593833,,Finance,premium
+usr_0652,professional,30,female,1528,1886,True,True,early_bird,New York,40.735362720027446,-73.99402654285669,,Marketing,premium
+usr_0653,student,18,non-binary,525,749,False,False,flexible,Boston,42.388232185574736,-71.05107016005796,Boston University,,premium
+usr_0654,student,20,female,960,1340,False,False,night_owl,Boston,42.36282651809153,-71.01825790360856,Boston University,,basic
+usr_0655,professional,22,female,1048,1522,False,False,night_owl,New York,40.7545485843132,-74.02694954943286,,Education,premium
+usr_0656,professional,30,female,1558,2016,False,True,flexible,New York,40.733572135026755,-74.04977967738353,,Healthcare,basic
+usr_0657,professional,22,non-binary,1004,1387,False,False,night_owl,Boston,42.37319217902292,-71.06413265745896,,Healthcare,basic
+usr_0658,student,18,female,933,1358,True,True,flexible,Boston,42.33428932941129,-71.05883964288452,UT Austin,,basic
+usr_0659,student,22,male,545,1038,False,False,early_bird,Boston,42.40296602870149,-71.03281456554855,Stanford,,basic
+usr_0660,professional,24,female,1517,1909,False,False,night_owl,New York,40.710933337653564,-73.9662325327322,,Education,basic
+usr_0661,student,21,non-binary,660,1068,True,True,flexible,Austin,30.31531925291641,-97.71378571260033,NYU,,premium
+usr_0662,student,20,female,850,1205,True,False,flexible,Austin,30.28311137644695,-97.78221066860189,NYU,,basic
+usr_0663,professional,25,non-binary,1251,1598,False,True,flexible,New York,40.70346740699986,-73.96069799788211,,Healthcare,premium
+usr_0664,student,18,non-binary,831,1169,False,False,early_bird,New York,40.70869634793773,-73.96406125954273,NYU,,basic
+usr_0665,professional,28,female,1310,1967,False,True,night_owl,New York,40.725034326461724,-73.95788221632377,,Healthcare,premium
+usr_0666,professional,25,female,1619,2289,False,False,flexible,Austin,30.290412260684295,-97.75759589435481,,Tech,premium
+usr_0667,student,18,non-binary,606,1104,False,False,night_owl,Boston,42.36224596387215,-71.01116920920084,UT Austin,,premium
+usr_0668,student,22,non-binary,861,1068,True,True,flexible,Boston,42.387408904169746,-71.07790000628282,UC Berkeley,,basic
+usr_0669,student,18,male,926,1164,False,True,flexible,Austin,30.29533488406144,-97.69708322152712,UC Berkeley,,basic
+usr_0670,student,19,female,841,1133,False,False,night_owl,Boston,42.3599895664536,-71.10768968832238,UT Austin,,basic
+usr_0671,student,19,male,535,835,False,False,night_owl,Austin,30.25489855419263,-97.73790096978793,NYU,,basic
+usr_0672,professional,26,female,1727,2196,False,True,night_owl,Austin,30.249366998965954,-97.70829579103984,,Education,premium
+usr_0673,professional,29,male,1602,2179,False,False,flexible,Austin,30.260070202098643,-97.79018302363548,,Finance,basic
+usr_0674,student,20,non-binary,863,1203,False,False,flexible,Austin,30.21724427814372,-97.70296169033581,Stanford,,basic
+usr_0675,student,20,non-binary,533,861,False,True,night_owl,San Francisco,37.72939112989956,-122.39329920765046,Boston University,,premium
+usr_0676,professional,22,male,1403,1819,False,True,early_bird,Boston,42.31336179483416,-71.1031297071584,,Finance,basic
+usr_0677,student,20,male,845,1250,False,False,early_bird,San Francisco,37.787103956237104,-122.37015577106251,Boston University,,basic
+usr_0678,student,22,male,967,1347,False,False,early_bird,San Francisco,37.76075784615249,-122.40373689262921,UT Austin,,premium
+usr_0679,professional,23,non-binary,1768,2125,False,True,flexible,San Francisco,37.81263556122053,-122.37196277613207,,Healthcare,premium
+usr_0680,student,19,non-binary,814,1216,False,False,night_owl,Boston,42.385277217303916,-71.08603055905996,Stanford,,premium
+usr_0681,student,18,female,900,1377,False,False,flexible,New York,40.7494770354506,-74.02775212560229,Boston University,,premium
+usr_0682,professional,25,female,1708,2263,False,False,early_bird,San Francisco,37.76856141897688,-122.41139111653305,,Finance,premium
+usr_0683,student,20,male,575,1056,False,False,early_bird,San Francisco,37.80886596557088,-122.45501856496851,NYU,,basic
+usr_0684,student,19,female,539,871,False,True,night_owl,Boston,42.352044799395735,-71.03086344969931,UC Berkeley,,basic
+usr_0685,student,19,male,583,1024,False,False,flexible,Boston,42.33056801090573,-71.04978696967414,NYU,,basic
+usr_0686,professional,30,female,1367,1813,False,True,flexible,San Francisco,37.78428024808096,-122.46611903758713,,Marketing,basic
+usr_0687,professional,30,male,1474,2097,True,True,early_bird,Boston,42.33962418024897,-71.02095034292718,,Finance,basic
+usr_0688,student,18,male,694,1173,False,True,early_bird,Austin,30.299874676802624,-97.78833587425635,Boston University,,basic
+usr_0689,student,21,non-binary,981,1204,True,False,night_owl,San Francisco,37.76016026059289,-122.38692121437222,UC Berkeley,,premium
+usr_0690,student,19,female,940,1320,False,False,night_owl,San Francisco,37.753147242637006,-122.42687718145622,UC Berkeley,,premium
+usr_0691,student,22,male,850,1303,False,True,flexible,Austin,30.271870052055675,-97.73989783210158,Stanford,,basic
+usr_0692,student,22,female,748,1135,True,False,night_owl,Boston,42.36235101810856,-71.1034365579999,NYU,,premium
+usr_0693,student,19,female,667,969,True,False,night_owl,Boston,42.34051987196363,-71.07850574877449,UT Austin,,basic
+usr_0694,professional,24,male,1383,1861,False,True,early_bird,Austin,30.22239009435873,-97.7739881290504,,Healthcare,premium
+usr_0695,professional,27,female,1510,2048,False,True,early_bird,Boston,42.351694390458185,-71.03299310607416,,Tech,premium
+usr_0696,professional,23,female,1541,2030,False,False,flexible,New York,40.74460267491387,-74.03071863939108,,Tech,basic
+usr_0697,professional,24,non-binary,1205,1689,False,False,early_bird,Austin,30.254294100815777,-97.70290598032508,,Finance,premium
+usr_0698,professional,27,male,1739,2077,False,True,flexible,Boston,42.332148843468914,-71.03265171155243,,Healthcare,basic
+usr_0699,student,22,female,955,1395,True,False,night_owl,Boston,42.34816896811609,-71.06745302844605,Stanford,,premium
+usr_0700,student,19,non-binary,701,932,False,False,flexible,Boston,42.326832130400106,-71.03083682825743,NYU,,basic
+usr_0701,professional,30,non-binary,1650,1959,False,True,early_bird,Austin,30.26538674792746,-97.75692897451404,,Tech,basic
+usr_0702,professional,25,female,1110,1562,False,False,flexible,New York,40.675794137226795,-73.99999083025565,,Finance,basic
+usr_0703,professional,22,male,1190,1706,False,False,early_bird,New York,40.680008922929524,-73.95875800009598,,Finance,premium
+usr_0704,professional,29,non-binary,1193,1596,False,False,early_bird,San Francisco,37.74291957541282,-122.45957650078108,,Education,basic
+usr_0705,professional,27,female,1000,1677,False,False,flexible,New York,40.735698106165586,-73.96983090962127,,Finance,premium
+usr_0706,student,18,non-binary,917,1367,False,True,night_owl,Austin,30.22238952995184,-97.7788829553296,UC Berkeley,,basic
+usr_0707,professional,27,female,1261,1900,False,True,early_bird,Austin,30.315052546838913,-97.70744627762521,,Tech,premium
+usr_0708,student,18,male,575,949,False,True,early_bird,Austin,30.260732422145523,-97.73816902285199,Boston University,,premium
+usr_0709,student,18,female,950,1420,False,True,night_owl,New York,40.71346726489828,-74.01727627288219,UC Berkeley,,basic
+usr_0710,student,21,male,901,1143,False,False,flexible,Austin,30.3010997327718,-97.7919582016546,UT Austin,,basic
+usr_0711,student,19,male,788,1257,False,True,early_bird,New York,40.74712780909364,-74.04624856743591,NYU,,premium
+usr_0712,student,20,non-binary,912,1279,False,False,night_owl,Austin,30.222366872165797,-97.74262044016955,NYU,,premium
+usr_0713,student,20,female,835,1047,False,True,early_bird,Austin,30.313351333898307,-97.72165892363734,UC Berkeley,,basic
+usr_0714,student,20,non-binary,703,982,False,True,flexible,New York,40.67597150285791,-73.9694704241091,Boston University,,premium
+usr_0715,professional,25,female,1094,1544,False,False,early_bird,Boston,42.34175496652679,-71.02725892150349,,Finance,basic
+usr_0716,professional,30,female,1518,2023,False,True,night_owl,San Francisco,37.7873874099607,-122.41222540168562,,Tech,basic
+usr_0717,student,20,female,678,1087,True,True,flexible,San Francisco,37.74965100731404,-122.45311849503231,Stanford,,premium
+usr_0718,professional,22,male,1112,1423,False,False,flexible,New York,40.69156327290437,-74.02532234004778,,Education,basic
+usr_0719,professional,22,male,1096,1400,True,True,flexible,San Francisco,37.798169905059034,-122.42894726144262,,Education,basic
+usr_0720,student,20,female,532,781,False,False,early_bird,San Francisco,37.76817668795993,-122.40085561167781,Boston University,,premium
+usr_0721,professional,26,male,1449,1795,False,True,night_owl,Austin,30.25534410414133,-97.6948950462984,,Education,premium
+usr_0722,professional,25,female,1693,2383,False,False,night_owl,New York,40.72602821536377,-74.03610078610406,,Education,basic
+usr_0723,student,20,non-binary,627,1074,False,False,early_bird,San Francisco,37.82393617819984,-122.43687460940754,Boston University,,basic
+usr_0724,student,19,female,860,1116,False,True,early_bird,Boston,42.311248065974944,-71.06388834735252,Stanford,,premium
+usr_0725,professional,22,male,1321,1626,False,True,flexible,New York,40.71757846943834,-73.95810424929589,,Marketing,premium
+usr_0726,professional,30,male,1081,1599,False,True,early_bird,Boston,42.36207042628945,-71.10149577820876,,Healthcare,premium
+usr_0727,student,20,male,765,1062,False,False,early_bird,Austin,30.265503969755887,-97.76624662439323,UC Berkeley,,basic
+usr_0728,student,21,female,779,1052,False,False,flexible,New York,40.73177788492481,-74.04160580864277,Boston University,,basic
+usr_0729,professional,28,non-binary,1294,1812,False,False,night_owl,Boston,42.31765836138541,-71.01375767791544,,Healthcare,premium
+usr_0730,professional,30,non-binary,1147,1554,False,False,flexible,Austin,30.263002221166825,-97.78389047467671,,Tech,basic
+usr_0731,professional,23,male,1413,2021,False,False,night_owl,Austin,30.218711068421445,-97.69659846305456,,Marketing,basic
+usr_0732,professional,30,non-binary,1480,2131,True,True,night_owl,Boston,42.37110074170795,-71.07760926057863,,Education,premium
+usr_0733,professional,25,male,1058,1615,False,False,early_bird,Boston,42.39670956336117,-71.01422662710766,,Finance,premium
+usr_0734,student,19,non-binary,972,1437,False,False,early_bird,San Francisco,37.78612581507619,-122.44809149913152,Boston University,,premium
+usr_0735,student,20,male,547,994,True,True,night_owl,Boston,42.36885858711094,-71.03878604055825,UC Berkeley,,premium
+usr_0736,student,18,female,992,1475,True,False,early_bird,San Francisco,37.78764865717843,-122.43083864871343,Stanford,,basic
+usr_0737,professional,28,non-binary,1136,1599,False,False,early_bird,Boston,42.40406515112935,-71.08685163065266,,Finance,premium
+usr_0738,student,18,male,736,981,False,False,night_owl,Austin,30.236054060574926,-97.72585395019749,UC Berkeley,,premium
+usr_0739,student,18,non-binary,829,1311,False,False,night_owl,San Francisco,37.768258279263264,-122.46013745169486,NYU,,basic
+usr_0740,professional,26,non-binary,1126,1792,False,True,flexible,New York,40.68867116421555,-74.01255966809934,,Finance,premium
+usr_0741,student,18,female,910,1357,False,False,flexible,Austin,30.240117195121414,-97.7384124034124,Stanford,,basic
+usr_0742,student,18,female,669,1080,False,False,early_bird,Austin,30.237602466573858,-97.72770059076602,UC Berkeley,,premium
+usr_0743,professional,26,male,1150,1560,False,False,flexible,Austin,30.291072315072654,-97.79172544459887,,Marketing,premium
+usr_0744,professional,22,female,1365,1733,False,False,flexible,Austin,30.224914516853957,-97.70198317148198,,Marketing,basic
+usr_0745,professional,23,female,1313,1773,True,False,early_bird,Austin,30.284487166859808,-97.78498508214638,,Finance,premium
+usr_0746,professional,28,male,1649,2286,True,True,night_owl,Boston,42.39060903184957,-71.02660161949582,,Education,premium
+usr_0747,professional,29,male,1685,2371,False,True,night_owl,New York,40.724478360785255,-73.9817118506332,,Healthcare,basic
+usr_0748,student,20,non-binary,737,1200,False,False,early_bird,San Francisco,37.73174587193336,-122.43228870615698,Boston University,,premium
+usr_0749,student,18,male,889,1195,False,False,early_bird,New York,40.716633194325574,-74.02911464856179,UT Austin,,basic
+usr_0750,student,21,female,852,1233,False,False,early_bird,Boston,42.39608238353913,-71.10539920851932,UC Berkeley,,premium
+usr_0751,professional,26,non-binary,1769,2126,True,False,night_owl,Austin,30.24203836087432,-97.72255391697165,,Education,premium
+usr_0752,professional,29,female,1419,1832,False,False,night_owl,New York,40.72773223245769,-73.9623719378531,,Marketing,premium
+usr_0753,professional,23,female,1062,1511,False,True,night_owl,Austin,30.29570977140957,-97.73321545999205,,Marketing,premium
+usr_0754,student,22,non-binary,759,1172,False,False,night_owl,Austin,30.267463124263013,-97.78748239226526,Boston University,,premium
+usr_0755,student,21,non-binary,975,1381,False,False,night_owl,San Francisco,37.753003808138104,-122.39810399921411,NYU,,basic
+usr_0756,professional,27,non-binary,1753,2173,False,False,early_bird,Boston,42.336123659798524,-71.09295077374586,,Tech,basic
+usr_0757,student,22,non-binary,632,1033,True,False,night_owl,New York,40.75705313075201,-73.98132233604663,NYU,,basic
+usr_0758,student,20,female,608,891,False,False,flexible,Boston,42.35472012209776,-71.02831554673821,NYU,,basic
+usr_0759,professional,22,non-binary,1195,1634,False,False,flexible,San Francisco,37.74989569463976,-122.41789943402902,,Healthcare,premium
+usr_0760,professional,28,female,1664,2240,False,False,early_bird,New York,40.737053083284046,-74.04833641935248,,Education,premium
+usr_0761,student,18,male,736,967,False,False,night_owl,San Francisco,37.80583243982853,-122.39076422669385,NYU,,premium
+usr_0762,professional,22,female,1361,1974,False,False,night_owl,San Francisco,37.81901208125337,-122.38176805668577,,Finance,basic
+usr_0763,professional,26,female,1136,1441,True,True,flexible,Austin,30.272537118974977,-97.74278675274485,,Education,basic
+usr_0764,student,18,non-binary,617,1077,False,True,night_owl,San Francisco,37.792594078299686,-122.38560916251481,UT Austin,,basic
+usr_0765,professional,28,female,1413,2025,False,False,flexible,San Francisco,37.726225103350394,-122.43980571111413,,Education,premium
+usr_0766,student,22,female,586,926,False,True,flexible,San Francisco,37.79709292275157,-122.43091963827789,NYU,,premium
+usr_0767,professional,28,male,1044,1590,False,False,flexible,New York,40.66299921352191,-73.98412603821464,,Healthcare,premium
+usr_0768,professional,27,female,1619,1936,False,True,night_owl,Boston,42.33977866820199,-71.05476303898426,,Marketing,basic
+usr_0769,student,18,non-binary,625,1059,False,True,night_owl,Austin,30.290441386481266,-97.70493375176673,UC Berkeley,,basic
+usr_0770,professional,24,female,1673,2173,False,True,night_owl,New York,40.68398943304401,-74.02489975052673,,Marketing,basic
+usr_0771,professional,28,male,1246,1592,True,False,early_bird,San Francisco,37.76400328691274,-122.44597966290736,,Marketing,premium
+usr_0772,student,21,male,651,922,False,True,flexible,New York,40.76142466719514,-74.01452641730326,UC Berkeley,,basic
+usr_0773,professional,22,male,1480,1798,False,False,flexible,Boston,42.37799784930381,-71.06771352595824,,Marketing,basic
+usr_0774,student,19,male,948,1288,False,False,night_owl,San Francisco,37.81195269662694,-122.40625810787816,Stanford,,basic
+usr_0775,student,22,non-binary,547,991,True,False,early_bird,New York,40.67452039056803,-74.02227934244343,UC Berkeley,,basic
+usr_0776,student,19,female,516,786,False,True,early_bird,Boston,42.3215285769998,-71.03241990275407,NYU,,basic
+usr_0777,professional,24,non-binary,1006,1619,False,False,flexible,San Francisco,37.77568050639588,-122.4274728338834,,Healthcare,basic
+usr_0778,student,18,female,561,777,False,False,night_owl,New York,40.74853089023608,-73.98867535606455,Stanford,,basic
+usr_0779,student,20,female,706,934,True,True,early_bird,Boston,42.37294264566146,-71.04003683706921,UT Austin,,basic
+usr_0780,student,21,female,643,867,False,True,night_owl,San Francisco,37.798031651970334,-122.39967245809461,Boston University,,basic
+usr_0781,student,18,non-binary,592,877,True,True,night_owl,Austin,30.301532616778786,-97.74459053400204,UC Berkeley,,premium
+usr_0782,student,20,male,617,1049,False,False,flexible,San Francisco,37.7780577396775,-122.41834382045906,UC Berkeley,,basic
+usr_0783,student,20,female,949,1419,False,False,flexible,New York,40.70943097561402,-74.04843002726902,UT Austin,,premium
+usr_0784,student,18,non-binary,731,1076,False,True,flexible,New York,40.752977402854626,-74.03565272575024,Stanford,,premium
+usr_0785,student,21,male,738,1122,False,False,night_owl,Austin,30.291508153963136,-97.70830721162366,NYU,,basic
+usr_0786,student,21,non-binary,812,1060,False,False,early_bird,San Francisco,37.73231054225749,-122.43185310715334,Boston University,,basic
+usr_0787,student,22,non-binary,834,1053,True,True,night_owl,San Francisco,37.8246182353903,-122.41349407150534,UT Austin,,premium
+usr_0788,professional,24,female,1002,1483,True,False,flexible,Boston,42.38302347429137,-71.048059106412,,Finance,basic
+usr_0789,student,21,non-binary,559,880,True,True,early_bird,Austin,30.252194493952963,-97.70017115977379,UC Berkeley,,basic
+usr_0790,professional,23,male,1061,1616,False,True,night_owl,New York,40.71119893681798,-74.05546865243316,,Finance,premium
+usr_0791,professional,23,male,1316,1822,False,True,flexible,San Francisco,37.72976576636617,-122.41129849066249,,Tech,premium
+usr_0792,student,18,non-binary,749,1243,False,False,early_bird,Austin,30.284947341482347,-97.71724981190836,Boston University,,premium
+usr_0793,student,20,non-binary,984,1394,False,False,night_owl,Austin,30.279247378505197,-97.71887468128008,Boston University,,basic
+usr_0794,student,21,female,764,1183,False,True,early_bird,San Francisco,37.763975515232964,-122.45353211263102,UC Berkeley,,basic
+usr_0795,student,20,male,776,1039,False,False,flexible,Boston,42.38753026829446,-71.02364150450616,Stanford,,basic
+usr_0796,professional,26,male,1469,1830,False,False,night_owl,San Francisco,37.74054767160036,-122.42200787798839,,Education,premium
+usr_0797,professional,27,non-binary,1527,1834,False,True,early_bird,San Francisco,37.7837504935159,-122.45086272209174,,Marketing,basic
+usr_0798,student,22,non-binary,942,1235,False,False,early_bird,New York,40.74966396398234,-73.98356555936705,NYU,,premium
+usr_0799,student,20,male,706,986,False,True,flexible,New York,40.72126680901658,-74.04263494185895,UC Berkeley,,premium
+usr_0800,student,20,female,845,1323,False,True,flexible,San Francisco,37.79085107686408,-122.38977585494585,Boston University,,basic
+usr_0801,professional,27,non-binary,1504,2042,False,False,night_owl,San Francisco,37.788576171704435,-122.39457671686681,,Healthcare,basic
+usr_0802,professional,22,non-binary,1684,2139,False,False,night_owl,San Francisco,37.77121147138375,-122.44155424536264,,Education,basic
+usr_0803,professional,25,female,1789,2162,False,False,flexible,San Francisco,37.79109689447939,-122.38790602714595,,Tech,basic
+usr_0804,professional,25,non-binary,1479,2057,False,True,early_bird,Boston,42.40843056568185,-71.03022916592926,,Tech,premium
+usr_0805,student,19,female,856,1259,False,False,early_bird,New York,40.67786081032183,-74.0342769113547,NYU,,premium
+usr_0806,professional,26,male,1574,1895,False,True,night_owl,New York,40.66616764038745,-73.96808142273987,,Marketing,basic
+usr_0807,professional,24,female,1590,1894,False,True,early_bird,Boston,42.373103987848,-71.02308796057488,,Finance,premium
+usr_0808,professional,27,female,1216,1571,False,False,night_owl,New York,40.682906515205,-74.00457989599907,,Healthcare,premium
+usr_0809,professional,28,non-binary,1103,1479,False,False,early_bird,Austin,30.299741566412393,-97.70861286522448,,Education,premium
+usr_0810,student,20,female,980,1361,False,False,night_owl,New York,40.73348378557805,-73.95927364124736,UC Berkeley,,basic
+usr_0811,student,20,male,775,1114,True,True,flexible,Boston,42.342763924942595,-71.0340816087951,UC Berkeley,,basic
+usr_0812,student,22,female,957,1319,False,False,flexible,Boston,42.36721622986224,-71.07849697275519,UC Berkeley,,premium
+usr_0813,professional,22,non-binary,1458,1944,False,True,night_owl,New York,40.74771790055017,-74.01539881982939,,Tech,basic
+usr_0814,professional,26,female,1597,2062,False,True,flexible,Austin,30.21891497819152,-97.70143966983575,,Education,premium
+usr_0815,professional,22,female,1355,1837,False,False,early_bird,Boston,42.39381196278307,-71.04694737999637,,Healthcare,basic
+usr_0816,professional,24,female,1514,2021,False,False,night_owl,Boston,42.351581511938896,-71.06866650447625,,Healthcare,premium
+usr_0817,student,20,non-binary,524,791,False,True,flexible,Austin,30.316267915706575,-97.71742698329314,Boston University,,basic
+usr_0818,student,20,female,949,1222,False,True,early_bird,Boston,42.323943549332945,-71.05101598319644,UC Berkeley,,premium
+usr_0819,student,20,female,842,1180,False,False,flexible,Austin,30.310113952001544,-97.75890947218944,UT Austin,,basic
+usr_0820,professional,26,female,1190,1804,False,True,early_bird,New York,40.70972852273258,-74.01169406376695,,Tech,premium
+usr_0821,student,19,non-binary,887,1332,False,False,night_owl,New York,40.74324140596775,-73.98448998387163,Stanford,,premium
+usr_0822,professional,30,female,1013,1515,False,True,flexible,Boston,42.40502006931809,-71.02561680981309,,Marketing,premium
+usr_0823,student,20,female,554,935,False,False,night_owl,New York,40.70011226184224,-73.9618308013342,UT Austin,,basic
+usr_0824,student,22,female,927,1259,False,True,night_owl,Boston,42.31553907485223,-71.04447432763492,Stanford,,basic
+usr_0825,student,18,male,988,1369,True,False,early_bird,New York,40.69032882134519,-74.04037934313133,Stanford,,premium
+usr_0826,professional,28,non-binary,1259,1751,False,False,night_owl,Austin,30.235135601028922,-97.72258608544294,,Education,basic
+usr_0827,professional,27,female,1753,2261,False,True,early_bird,Austin,30.300936707977016,-97.77612715714231,,Healthcare,premium
+usr_0828,student,21,male,933,1244,False,False,flexible,San Francisco,37.727396622212005,-122.45225658232894,UC Berkeley,,premium
+usr_0829,professional,29,female,1117,1436,False,False,flexible,New York,40.75889201469288,-74.00240649211479,,Finance,basic
+usr_0830,professional,29,male,1089,1482,False,False,early_bird,New York,40.7509615639878,-73.99755002044692,,Marketing,premium
+usr_0831,student,18,non-binary,729,1220,False,False,early_bird,Boston,42.31795578309237,-71.03484352767404,Stanford,,premium
+usr_0832,student,21,non-binary,923,1421,False,False,early_bird,San Francisco,37.73009893519777,-122.46622562346269,NYU,,premium
+usr_0833,professional,29,female,1720,2147,False,False,night_owl,New York,40.72443144922329,-74.03137139811895,,Tech,basic
+usr_0834,professional,28,male,1044,1582,False,False,early_bird,New York,40.73114537774075,-74.0184558890332,,Healthcare,premium
+usr_0835,professional,28,male,1087,1642,False,False,night_owl,New York,40.74306403123529,-73.95627621000963,,Healthcare,premium
+usr_0836,professional,25,non-binary,1233,1771,False,False,early_bird,San Francisco,37.78520395550533,-122.40750084353014,,Tech,premium
+usr_0837,student,22,non-binary,721,1196,False,True,night_owl,Boston,42.34485070824252,-71.06536063538242,UT Austin,,premium
+usr_0838,student,21,female,932,1404,False,True,early_bird,San Francisco,37.8101547421246,-122.37560347685661,UT Austin,,basic
+usr_0839,professional,24,non-binary,1493,1803,False,False,flexible,Boston,42.389040942191365,-71.06727819411546,,Finance,basic
+usr_0840,student,19,male,789,1239,False,False,flexible,Austin,30.264110721104757,-97.76624378325464,UT Austin,,premium
+usr_0841,professional,25,female,1782,2165,False,True,flexible,Austin,30.31450767979123,-97.71717074930815,,Healthcare,premium
+usr_0842,professional,29,male,1583,2178,False,True,night_owl,Boston,42.31097061470626,-71.09334285631306,,Marketing,basic
+usr_0843,student,20,female,609,1000,False,False,night_owl,Boston,42.34003833737054,-71.08564940077922,NYU,,premium
+usr_0844,professional,28,male,1539,1887,False,True,early_bird,Austin,30.252569668658072,-97.76285209708321,,Finance,premium
+usr_0845,student,21,male,600,1081,False,False,night_owl,Boston,42.39100236402917,-71.09420780764162,UT Austin,,basic
+usr_0846,student,19,female,530,740,False,False,night_owl,New York,40.71914083644839,-73.97561951095166,NYU,,premium
+usr_0847,student,22,female,691,1156,False,True,flexible,New York,40.71335087603899,-74.04159212139868,UC Berkeley,,basic
+usr_0848,student,20,non-binary,927,1238,True,False,night_owl,New York,40.68022434016454,-73.96845943748782,Stanford,,basic
+usr_0849,student,18,female,746,1168,False,True,night_owl,Boston,42.34074634680429,-71.02666187888146,UT Austin,,premium
+usr_0850,student,19,male,680,1063,False,False,flexible,Boston,42.34648096411409,-71.08982740124091,Stanford,,basic
+usr_0851,student,18,non-binary,675,892,False,False,early_bird,Boston,42.37682123371942,-71.03119507143482,Stanford,,basic
+usr_0852,student,19,female,770,1136,False,False,flexible,San Francisco,37.78115552012731,-122.39288396711832,UT Austin,,basic
+usr_0853,student,21,female,717,1135,False,True,early_bird,San Francisco,37.77717601415619,-122.42231326437768,Boston University,,basic
+usr_0854,student,18,female,946,1183,False,True,early_bird,New York,40.74662304210818,-74.01985962209328,Stanford,,basic
+usr_0855,professional,24,male,1047,1364,False,False,night_owl,New York,40.675123257571634,-73.98614693747909,,Healthcare,premium
+usr_0856,professional,30,female,1223,1840,False,False,early_bird,San Francisco,37.815229801437575,-122.38041162735264,,Finance,premium
+usr_0857,professional,22,non-binary,1228,1917,False,True,early_bird,Austin,30.273972731793105,-97.7351685533338,,Finance,basic
+usr_0858,professional,27,female,1131,1469,False,True,flexible,New York,40.75603227582289,-73.98183973805482,,Tech,basic
+usr_0859,professional,27,male,1190,1609,False,False,flexible,Boston,42.32862703553833,-71.08103569368849,,Tech,premium
+usr_0860,professional,24,non-binary,1236,1781,False,False,early_bird,New York,40.74537109515607,-74.02742924323391,,Finance,premium
+usr_0861,professional,27,female,1711,2257,False,False,flexible,Austin,30.274326046993707,-97.77879988773343,,Education,premium
+usr_0862,professional,24,female,1386,1941,False,False,night_owl,San Francisco,37.73360172183028,-122.41372150890717,,Tech,basic
+usr_0863,professional,26,male,1701,2308,False,False,night_owl,New York,40.73007646144125,-74.03394957365643,,Tech,basic
+usr_0864,professional,26,non-binary,1761,2144,False,False,early_bird,Austin,30.24216689527402,-97.7667752653482,,Finance,premium
+usr_0865,student,22,female,544,870,False,False,flexible,San Francisco,37.784928146052806,-122.4640485537087,UC Berkeley,,basic
+usr_0866,professional,25,male,1716,2352,False,True,early_bird,New York,40.67800485674245,-74.01016764054124,,Tech,premium
+usr_0867,professional,22,male,1057,1684,False,False,early_bird,San Francisco,37.816973965034265,-122.46539408809492,,Tech,basic
+usr_0868,professional,29,female,1775,2389,False,True,early_bird,Boston,42.33391466536657,-71.01805654481205,,Healthcare,premium
+usr_0869,student,22,non-binary,996,1351,False,False,flexible,San Francisco,37.80095756424553,-122.45395077959951,UC Berkeley,,basic
+usr_0870,student,19,male,745,1154,False,False,early_bird,Austin,30.268492216477476,-97.72269167286787,UT Austin,,premium
+usr_0871,student,22,non-binary,595,1015,False,True,early_bird,Austin,30.28801218349006,-97.7455312181989,Stanford,,basic
+usr_0872,professional,26,non-binary,1605,2053,False,False,early_bird,San Francisco,37.72944525004358,-122.40473995560512,,Healthcare,basic
+usr_0873,student,20,male,615,957,False,False,flexible,New York,40.75386057172145,-74.00501459904496,NYU,,premium
+usr_0874,professional,26,female,1470,2153,False,False,night_owl,San Francisco,37.728391155265626,-122.41428400380836,,Education,premium
+usr_0875,student,21,female,636,1017,False,False,early_bird,San Francisco,37.82453982936791,-122.38979925975727,Stanford,,premium
+usr_0876,student,20,non-binary,597,1004,False,True,flexible,Boston,42.33384785567523,-71.10393856266612,UT Austin,,premium
+usr_0877,professional,22,non-binary,1236,1927,False,True,early_bird,Boston,42.338204975016694,-71.09155039496449,,Education,basic
+usr_0878,student,18,non-binary,606,1037,False,True,flexible,San Francisco,37.744884127128195,-122.46384749671908,Boston University,,basic
+usr_0879,student,20,female,850,1322,False,True,flexible,San Francisco,37.74597814493547,-122.41375437941745,UC Berkeley,,basic
+usr_0880,student,22,male,840,1095,False,True,early_bird,San Francisco,37.76363225179753,-122.46278348111655,Stanford,,premium
+usr_0881,professional,26,non-binary,1492,1983,False,False,early_bird,Boston,42.3532112405097,-71.10014513359721,,Tech,basic
+usr_0882,professional,22,non-binary,1226,1896,False,False,flexible,San Francisco,37.75940837455133,-122.46638961277887,,Healthcare,premium
+usr_0883,student,20,female,949,1211,False,True,night_owl,Boston,42.31424991671831,-71.04519052991755,Boston University,,premium
+usr_0884,professional,22,female,1005,1451,False,False,night_owl,Boston,42.32933098960336,-71.07933454583875,,Education,premium
+usr_0885,student,22,male,870,1313,False,False,early_bird,Boston,42.38400669759394,-71.0811535320275,NYU,,basic
+usr_0886,student,20,female,663,920,False,False,early_bird,San Francisco,37.77046191564373,-122.40158861690458,Stanford,,premium
+usr_0887,student,18,non-binary,604,1031,False,True,night_owl,Austin,30.27946895409498,-97.69408911539131,UT Austin,,basic
+usr_0888,student,19,non-binary,751,1188,False,False,night_owl,New York,40.670693940294655,-74.01172018634563,NYU,,premium
+usr_0889,professional,22,non-binary,1209,1812,False,False,early_bird,Austin,30.300657179025563,-97.69955154864725,,Tech,premium
+usr_0890,student,19,female,887,1223,False,False,flexible,New York,40.686798936387,-73.98498673594355,Stanford,,premium
+usr_0891,student,22,non-binary,524,1013,False,True,early_bird,Austin,30.236139341788483,-97.79259734473902,Stanford,,premium
+usr_0892,student,19,female,572,1053,False,True,night_owl,Boston,42.37485164648434,-71.08159593806721,Boston University,,premium
+usr_0893,professional,24,non-binary,1151,1455,False,False,early_bird,Austin,30.228679692725127,-97.69894670897155,,Tech,premium
+usr_0894,professional,22,non-binary,1270,1732,False,True,early_bird,Boston,42.331344727719554,-71.04254764060865,,Healthcare,premium
+usr_0895,professional,23,female,1350,1989,False,True,flexible,New York,40.73854644454507,-74.02649276507357,,Tech,basic
+usr_0896,professional,28,female,1367,1795,False,False,early_bird,New York,40.70680580465094,-73.98302880935026,,Marketing,basic
+usr_0897,professional,24,female,1377,1825,True,False,early_bird,Austin,30.260195761977982,-97.7100050828945,,Tech,basic
+usr_0898,student,22,female,945,1438,False,True,early_bird,Austin,30.28541531615616,-97.6981100331754,UC Berkeley,,basic
+usr_0899,student,21,male,962,1186,False,False,early_bird,San Francisco,37.74134055290789,-122.45774169254443,UT Austin,,premium
+usr_0900,student,22,female,569,881,False,False,early_bird,San Francisco,37.72942491890189,-122.4476091291748,Stanford,,premium
+usr_0901,student,21,female,590,807,False,False,night_owl,San Francisco,37.735485323587795,-122.38209806059703,Boston University,,basic
+usr_0902,student,20,non-binary,539,980,False,True,night_owl,New York,40.718857980900104,-73.96173408230334,Boston University,,basic
+usr_0903,student,20,female,560,951,False,False,early_bird,San Francisco,37.73534545181002,-122.41171426188673,UC Berkeley,,basic
+usr_0904,student,22,female,555,991,False,False,early_bird,Boston,42.36860784422062,-71.08627247491833,NYU,,premium
+usr_0905,student,20,non-binary,739,940,False,True,flexible,Boston,42.38398666771331,-71.10565565539528,NYU,,basic
+usr_0906,student,20,female,975,1282,False,False,night_owl,Austin,30.227526500887503,-97.77584761230536,Boston University,,basic
+usr_0907,professional,29,male,1444,2124,False,True,early_bird,Boston,42.39197402294841,-71.01054327934862,,Marketing,basic
+usr_0908,professional,30,non-binary,1614,2136,False,False,flexible,San Francisco,37.80310507692638,-122.44539292595124,,Tech,basic
+usr_0909,student,19,male,746,976,False,False,early_bird,Austin,30.22247652578596,-97.72389887440534,UC Berkeley,,premium
+usr_0910,professional,28,female,1277,1616,False,False,early_bird,Boston,42.40904317657797,-71.05145632441277,,Education,basic
+usr_0911,student,18,non-binary,690,1071,True,False,night_owl,San Francisco,37.814674356650976,-122.39488205046304,Boston University,,premium
+usr_0912,professional,27,non-binary,1677,2075,True,False,early_bird,San Francisco,37.759981910933504,-122.43314402034409,,Finance,premium
+usr_0913,professional,22,male,1528,1917,False,True,night_owl,New York,40.678403581134,-73.97254090474047,,Tech,premium
+usr_0914,professional,27,non-binary,1162,1827,False,False,flexible,New York,40.68106723842397,-74.04204011326402,,Tech,premium
+usr_0915,professional,27,non-binary,1508,2090,False,True,early_bird,Boston,42.38825056477422,-71.08132425955587,,Marketing,basic
+usr_0916,student,20,female,559,764,False,False,early_bird,San Francisco,37.79281991512012,-122.46174317415664,Boston University,,basic
+usr_0917,professional,28,non-binary,1216,1541,True,True,night_owl,Boston,42.40381089449197,-71.07771978630441,,Education,premium
+usr_0918,professional,27,female,1709,2067,False,True,early_bird,Austin,30.282840960350065,-97.69598490926317,,Marketing,premium
+usr_0919,student,18,male,748,961,False,False,night_owl,San Francisco,37.80938623274896,-122.44700174541349,NYU,,basic
+usr_0920,student,21,male,874,1092,False,True,early_bird,Boston,42.387457210173075,-71.10449596206115,UC Berkeley,,premium
+usr_0921,professional,24,male,1336,1735,True,True,flexible,San Francisco,37.79303530132414,-122.37538168087478,,Education,premium
+usr_0922,student,21,non-binary,859,1203,True,True,early_bird,Boston,42.40002603589247,-71.01267385533907,Boston University,,premium
+usr_0923,student,20,male,787,1150,False,False,flexible,Boston,42.351417251720775,-71.04131770748958,UC Berkeley,,basic
+usr_0924,professional,26,female,1462,2000,False,False,night_owl,Austin,30.246000534592405,-97.73746719927429,,Tech,premium
+usr_0925,student,21,non-binary,899,1288,False,True,night_owl,San Francisco,37.74052837095498,-122.44739113231286,UC Berkeley,,premium
+usr_0926,professional,23,male,1286,1844,False,True,night_owl,San Francisco,37.748038063637686,-122.41915727128335,,Healthcare,basic
+usr_0927,student,20,male,658,1058,False,True,night_owl,New York,40.69410501450631,-73.9723501509382,Stanford,,premium
+usr_0928,professional,28,male,1503,2166,False,True,early_bird,New York,40.75444205445321,-73.99245856431381,,Tech,basic
+usr_0929,professional,30,female,1797,2326,False,True,flexible,Boston,42.3632294018351,-71.04115619287717,,Tech,premium
+usr_0930,professional,28,female,1571,1968,False,False,flexible,Boston,42.39254715176046,-71.09425637433971,,Healthcare,basic
+usr_0931,student,22,male,849,1170,False,False,early_bird,Austin,30.24091444659777,-97.78233858152402,Stanford,,premium
+usr_0932,professional,28,non-binary,1005,1592,False,False,early_bird,San Francisco,37.768277056601804,-122.44444969203172,,Tech,basic
+usr_0933,professional,30,female,1740,2241,False,False,flexible,Boston,42.36740422006191,-71.07637888037237,,Education,basic
+usr_0934,professional,24,non-binary,1105,1543,False,False,early_bird,Austin,30.288484599586095,-97.72343048885632,,Finance,basic
+usr_0935,professional,25,male,1415,1928,False,False,early_bird,New York,40.744842682025904,-74.01194264719877,,Marketing,basic
+usr_0936,student,18,non-binary,967,1316,False,False,early_bird,Austin,30.295529798295604,-97.76650715493679,UT Austin,,premium
+usr_0937,student,20,female,989,1191,False,True,flexible,San Francisco,37.82466228222514,-122.45028679115511,Boston University,,basic
+usr_0938,student,18,non-binary,517,829,True,False,early_bird,Austin,30.247649253274894,-97.77329044832797,Stanford,,premium
+usr_0939,professional,24,non-binary,1124,1598,False,True,night_owl,Boston,42.35208486976863,-71.05921044814998,,Finance,basic
+usr_0940,professional,28,male,1029,1609,False,True,flexible,New York,40.67882256009765,-74.03890635975792,,Tech,premium
+usr_0941,student,18,female,573,978,False,False,flexible,San Francisco,37.797323254761196,-122.4003594278089,Stanford,,premium
+usr_0942,professional,28,male,1638,1962,False,False,flexible,San Francisco,37.791071868264396,-122.40915505580334,,Healthcare,basic
+usr_0943,student,19,female,765,1063,True,True,night_owl,Boston,42.33359942775347,-71.02588490170021,NYU,,basic
+usr_0944,student,22,female,890,1298,False,False,flexible,Boston,42.333247521376535,-71.0220590476053,NYU,,premium
+usr_0945,student,21,female,620,1117,False,True,night_owl,Boston,42.40279163463311,-71.08753018584297,UC Berkeley,,premium
+usr_0946,student,18,male,742,959,False,False,night_owl,Austin,30.302995509091506,-97.7199842655545,Stanford,,premium
+usr_0947,professional,27,non-binary,1363,1901,True,False,flexible,San Francisco,37.72892580030093,-122.41056477790168,,Education,premium
+usr_0948,professional,25,non-binary,1757,2186,True,True,flexible,San Francisco,37.73108857016805,-122.41586320588183,,Finance,basic
+usr_0949,student,21,male,511,851,False,True,night_owl,Austin,30.3004363539661,-97.71253511946367,UC Berkeley,,premium
+usr_0950,professional,22,female,1375,1966,False,False,early_bird,San Francisco,37.80663053122132,-122.37636015798306,,Tech,basic
+usr_0951,student,21,non-binary,783,1100,False,False,flexible,Boston,42.343845427896426,-71.02183115445425,Stanford,,premium
+usr_0952,professional,28,female,1399,1968,True,True,flexible,San Francisco,37.80014683375865,-122.46427061510188,,Education,premium
+usr_0953,student,21,male,880,1372,False,True,flexible,New York,40.73555292302251,-74.00756088143991,UC Berkeley,,basic
+usr_0954,student,21,male,774,1079,False,False,early_bird,San Francisco,37.74575883677411,-122.43976079931247,UT Austin,,basic
+usr_0955,student,21,non-binary,784,1131,False,True,early_bird,Austin,30.290590537700187,-97.75844412401834,Boston University,,basic
+usr_0956,student,19,female,905,1328,False,True,night_owl,Boston,42.37806972168334,-71.1032319567834,NYU,,basic
+usr_0957,professional,25,non-binary,1029,1373,False,False,night_owl,Austin,30.25095324658838,-97.71281487910045,,Finance,basic
+usr_0958,student,20,non-binary,817,1237,False,False,early_bird,New York,40.697281760774615,-74.02226890458488,NYU,,basic
+usr_0959,student,21,non-binary,828,1258,False,True,night_owl,Boston,42.321213714733204,-71.04408949654658,UT Austin,,basic
+usr_0960,professional,25,female,1238,1872,False,False,early_bird,New York,40.74540646845483,-73.98869078690888,,Finance,premium
+usr_0961,student,21,female,549,753,True,True,early_bird,New York,40.678431697070884,-73.98220490526025,Boston University,,premium
+usr_0962,professional,26,male,1277,1900,False,True,early_bird,San Francisco,37.751964394198176,-122.46127703651933,,Healthcare,basic
+usr_0963,professional,30,non-binary,1617,2011,False,True,early_bird,San Francisco,37.82374209939635,-122.37167200674335,,Education,premium
+usr_0964,professional,24,female,1440,2080,False,False,night_owl,New York,40.749410154537784,-74.02705604783804,,Tech,premium
+usr_0965,professional,26,non-binary,1287,1908,False,True,night_owl,San Francisco,37.768336149814125,-122.42475580782035,,Tech,basic
+usr_0966,student,19,non-binary,815,1287,False,False,flexible,Austin,30.267271092583666,-97.7286138777185,UC Berkeley,,premium
+usr_0967,professional,28,non-binary,1244,1650,False,True,early_bird,New York,40.690693807607346,-74.04308255547569,,Healthcare,basic
+usr_0968,professional,26,male,1003,1629,False,True,flexible,San Francisco,37.72652003973395,-122.38756195752204,,Healthcare,premium
+usr_0969,professional,22,male,1224,1871,True,False,early_bird,Boston,42.329600898043864,-71.04369069381183,,Marketing,premium
+usr_0970,student,22,non-binary,605,1003,False,True,early_bird,Boston,42.33540263409203,-71.02234376168278,NYU,,basic
+usr_0971,professional,24,non-binary,1409,2004,False,False,flexible,San Francisco,37.73422714467782,-122.37301768391215,,Marketing,basic
+usr_0972,student,20,non-binary,511,905,False,True,flexible,Austin,30.28484837495206,-97.73367581726914,NYU,,basic
+usr_0973,student,19,non-binary,804,1147,False,False,night_owl,San Francisco,37.72544049236727,-122.46926537290435,UT Austin,,basic
+usr_0974,student,21,male,665,1148,False,True,flexible,Boston,42.386958133091326,-71.08627275699968,UC Berkeley,,basic
+usr_0975,professional,29,non-binary,1736,2368,False,True,early_bird,San Francisco,37.79101406784287,-122.40417646468676,,Tech,basic
+usr_0976,professional,26,male,1245,1752,False,True,night_owl,San Francisco,37.74613339742869,-122.4571992586423,,Finance,premium
+usr_0977,professional,23,non-binary,1362,1944,True,False,early_bird,San Francisco,37.79831512590417,-122.435268135405,,Healthcare,premium
+usr_0978,professional,30,non-binary,1321,1632,False,False,early_bird,San Francisco,37.75809715047359,-122.42286630660605,,Finance,basic
+usr_0979,student,18,female,509,934,False,False,flexible,New York,40.74700156615068,-74.00772865269231,Boston University,,premium
+usr_0980,student,19,male,820,1143,False,False,early_bird,New York,40.735225452749916,-74.00674009947782,Stanford,,premium
+usr_0981,student,19,female,658,914,False,True,flexible,Boston,42.406630272363046,-71.10385832263977,NYU,,premium
+usr_0982,professional,26,male,1155,1794,False,False,night_owl,Boston,42.36649195667557,-71.05887214647922,,Marketing,premium
+usr_0983,professional,26,non-binary,1657,2172,False,True,flexible,San Francisco,37.75899585714356,-122.37767319334223,,Tech,basic
+usr_0984,professional,27,female,1453,1788,True,True,early_bird,Austin,30.31634535678428,-97.72041611689518,,Marketing,premium
+usr_0985,professional,25,female,1439,1955,False,False,flexible,Boston,42.340888638201626,-71.02514691659239,,Finance,premium
+usr_0986,professional,25,female,1529,2122,True,False,night_owl,San Francisco,37.754482409749656,-122.46928879058038,,Education,basic
+usr_0987,professional,26,non-binary,1451,1899,False,False,early_bird,Austin,30.280571159976553,-97.73375386172953,,Tech,basic
+usr_0988,student,21,non-binary,899,1185,False,False,flexible,Austin,30.272857842850215,-97.7588269074572,Stanford,,basic
+usr_0989,student,21,female,900,1268,False,False,flexible,New York,40.70886698298335,-74.00610288830862,Stanford,,basic
+usr_0990,student,22,male,608,1090,True,False,night_owl,New York,40.703002721688826,-73.98310607998948,UT Austin,,basic
+usr_0991,professional,22,female,1244,1830,True,False,early_bird,San Francisco,37.75717265727267,-122.41396433187836,,Marketing,basic
+usr_0992,student,22,male,750,1161,False,True,night_owl,Austin,30.27377449506133,-97.741653867226,UC Berkeley,,premium
+usr_0993,student,18,male,594,1071,False,False,early_bird,Boston,42.376726786147906,-71.01001644686107,Boston University,,premium
+usr_0994,student,20,male,588,859,False,False,night_owl,New York,40.67229652752284,-74.02450815554111,Stanford,,premium
+usr_0995,student,20,female,922,1175,False,True,night_owl,Austin,30.26161035569066,-97.7399128233495,Boston University,,premium
+usr_0996,professional,24,non-binary,1531,1876,False,False,night_owl,New York,40.70918142497277,-74.02399726834376,,Finance,basic
+usr_0997,student,22,female,610,938,False,False,early_bird,New York,40.70307037209946,-73.98874927373264,UT Austin,,basic
+usr_0998,professional,27,female,1007,1335,False,True,night_owl,San Francisco,37.79436537728102,-122.43293293237656,,Finance,basic
+usr_0999,student,21,female,662,1058,False,False,night_owl,Austin,30.27504925082293,-97.72375778719437,Stanford,,premium

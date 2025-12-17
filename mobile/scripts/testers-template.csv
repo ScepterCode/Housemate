@@ -1,0 +1,7 @@
+email,name,group,platform
+john.doe@example.com,John Doe,internal,ios
+jane.smith@example.com,Jane Smith,internal,android
+alex.johnson@example.com,Alex Johnson,early-adopters,all
+sarah.williams@example.com,Sarah Williams,early-adopters,ios
+michael.brown@example.com,Michael Brown,general,android
+emily.davis@example.com,Emily Davis,general,all

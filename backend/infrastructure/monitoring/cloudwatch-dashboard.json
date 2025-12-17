@@ -1,0 +1,127 @@
+{
+  "dashboardName": "Housemate-API-Monitoring",
+  "dashboardBody": {
+    "widgets": [
+      {
+        "type": "metric",
+        "properties": {
+          "metrics": [
+            ["AWS/ApplicationELB", "RequestCount", { "stat": "Sum" }],
+            [".", "TargetResponseTime", { "stat": "Average" }],
+            [".", "HTTPCode_Target_2XX_Count", { "stat": "Sum" }],
+            [".", "HTTPCode_Target_4XX_Count", { "stat": "Sum" }],
+            [".", "HTTPCode_Target_5XX_Count", { "stat": "Sum" }]
+          ],
+          "period": 300,
+          "stat": "Average",
+          "region": "us-east-1",
+          "title": "API Load Balancer Metrics",
+          "yAxis": {
+            "left": {
+              "label": "Count"
+            }
+          }
+        }
+      },
+      {
+        "type": "metric",
+        "properties": {
+          "metrics": [
+            ["AWS/RDS", "CPUUtilization", { "stat": "Average" }],
+            [".", "DatabaseConnections", { "stat": "Average" }],
+            [".", "FreeableMemory", { "stat": "Average" }],
+            [".", "ReadLatency", { "stat": "Average" }],
+            [".", "WriteLatency", { "stat": "Average" }]
+          ],
+          "period": 300,
+          "stat": "Average",
+          "region": "us-east-1",
+          "title": "Database Performance",
+          "yAxis": {
+            "left": {
+              "label": "Utilization"
+            }
+          }
+        }
+      },
+      {
+        "type": "metric",
+        "properties": {
+          "metrics": [
+            ["AWS/ElastiCache", "CPUUtilization", { "stat": "Average" }],
+            [".", "CacheHits", { "stat": "Sum" }],
+            [".", "CacheMisses", { "stat": "Sum" }],
+            [".", "NetworkBytesIn", { "stat": "Sum" }],
+            [".", "NetworkBytesOut", { "stat": "Sum" }]
+          ],
+          "period": 300,
+          "stat": "Average",
+          "region": "us-east-1",
+          "title": "Redis Cache Performance",
+          "yAxis": {
+            "left": {
+              "label": "Count"
+            }
+          }
+        }
+      },
+      {
+        "type": "log",
+        "properties": {
+          "query": "SOURCE '/aws/housemate/api'\n| fields @timestamp, type, endpoint, method, statusCode, responseTime\n| filter type = 'api_metrics'\n| stats avg(responseTime) as avg_response_time, count(*) as request_count by endpoint\n| sort avg_response_time desc\n| limit 20",
+          "region": "us-east-1",
+          "title": "API Response Times by Endpoint",
+          "stacked": false
+        }
+      },
+      {
+        "type": "log",
+        "properties": {
+          "query": "SOURCE '/aws/housemate/api'\n| fields @timestamp, type, statusCode\n| filter type = 'api_metrics' and statusCode >= 400\n| stats count(*) as error_count by statusCode\n| sort error_count desc",
+          "region": "us-east-1",
+          "title": "API Error Distribution",
+          "stacked": false
+        }
+      },
+      {
+        "type": "log",
+        "properties": {
+          "query": "SOURCE '/aws/housemate/api'\n| fields @timestamp, type, action, userId\n| filter type = 'user_action'\n| stats count(*) as action_count by action\n| sort action_count desc\n| limit 10",
+          "region": "us-east-1",
+          "title": "Top User Actions",
+          "stacked": false
+        }
+      },
+      {
+        "type": "log",
+        "properties": {
+          "query": "SOURCE '/aws/housemate/api'\n| fields @timestamp, type, modelName, latency, accuracy\n| filter type = 'ml_metrics'\n| stats avg(latency) as avg_latency, avg(accuracy) as avg_accuracy, count(*) as prediction_count by modelName",
+          "region": "us-east-1",
+          "title": "ML Model Performance",
+          "stacked": false
+        }
+      },
+      {
+        "type": "metric",
+        "properties": {
+          "metrics": [
+            ["AWS/EC2", "CPUUtilization", { "stat": "Average" }],
+            [".", "NetworkIn", { "stat": "Sum" }],
+            [".", "NetworkOut", { "stat": "Sum" }],
+            [".", "DiskReadBytes", { "stat": "Sum" }],
+            [".", "DiskWriteBytes", { "stat": "Sum" }]
+          ],
+          "period": 300,
+          "stat": "Average",
+          "region": "us-east-1",
+          "title": "EC2 Instance Metrics",
+          "yAxis": {
+            "left": {
+              "label": "Utilization"
+            }
+          }
+        }
+      }
+    ]
+  }
+}

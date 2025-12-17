@@ -1,0 +1,183 @@
+# CloudWatch Alarms Configuration for Housemate API
+# Deploy using AWS CloudFormation or Terraform
+
+Resources:
+  # High Error Rate Alarm
+  HighErrorRateAlarm:
+    Type: AWS::CloudWatch::Alarm
+    Properties:
+      AlarmName: Housemate-API-HighErrorRate
+      AlarmDescription: Alert when API error rate exceeds 5% for 5 minutes
+      MetricName: HTTPCode_Target_5XX_Count
+      Namespace: AWS/ApplicationELB
+      Statistic: Sum
+      Period: 300
+      EvaluationPeriods: 1
+      Threshold: 5
+      ComparisonOperator: GreaterThanThreshold
+      TreatMissingData: notBreaching
+      AlarmActions:
+        - !Ref AlertSNSTopic
+
+  # Slow Response Time Alarm
+  SlowResponseTimeAlarm:
+    Type: AWS::CloudWatch::Alarm
+    Properties:
+      AlarmName: Housemate-API-SlowResponseTime
+      AlarmDescription: Alert when p95 response time exceeds 1 second for 5 minutes
+      Metrics:
+        - Id: m1
+          ReturnData: false
+          MetricStat:
+            Metric:
+              Namespace: AWS/ApplicationELB
+              MetricName: TargetResponseTime
+              Dimensions:
+                - Name: LoadBalancer
+                  Value: !Ref LoadBalancerName
+            Period: 300
+            Stat: p95
+        - Id: e1
+          Expression: m1 * 1000
+          Label: Response Time (ms)
+      EvaluationPeriods: 1
+      Threshold: 1000
+      ComparisonOperator: GreaterThanThreshold
+      TreatMissingData: notBreaching
+      AlarmActions:
+        - !Ref AlertSNSTopic
+
+  # High CPU Utilization Alarm (EC2)
+  HighCPUAlarm:
+    Type: AWS::CloudWatch::Alarm
+    Properties:
+      AlarmName: Housemate-API-HighCPU
+      AlarmDescription: Alert when CPU utilization exceeds 80% for 10 minutes
+      MetricName: CPUUtilization
+      Namespace: AWS/EC2
+      Statistic: Average
+      Period: 600
+      EvaluationPeriods: 1
+      Threshold: 80
+      ComparisonOperator: GreaterThanThreshold
+      TreatMissingData: notBreaching
+      AlarmActions:
+        - !Ref AlertSNSTopic
+
+  # Database Connection Pool Exhaustion Alarm
+  DatabaseConnectionsAlarm:
+    Type: AWS::CloudWatch::Alarm
+    Properties:
+      AlarmName: Housemate-DB-HighConnections
+      AlarmDescription: Alert when database connections exceed 80% of max
+      MetricName: DatabaseConnections
+      Namespace: AWS/RDS
+      Statistic: Average
+      Period: 300
+      EvaluationPeriods: 2
+      Threshold: 80
+      ComparisonOperator: GreaterThanThreshold
+      TreatMissingData: notBreaching
+      AlarmActions:
+        - !Ref AlertSNSTopic
+
+  # Redis Cache High CPU Alarm
+  RedisCPUAlarm:
+    Type: AWS::CloudWatch::Alarm
+    Properties:
+      AlarmName: Housemate-Redis-HighCPU
+      AlarmDescription: Alert when Redis CPU exceeds 75% for 5 minutes
+      MetricName: CPUUtilization
+      Namespace: AWS/ElastiCache
+      Statistic: Average
+      Period: 300
+      EvaluationPeriods: 1
+      Threshold: 75
+      ComparisonOperator: GreaterThanThreshold
+      TreatMissingData: notBreaching
+      AlarmActions:
+        - !Ref AlertSNSTopic
+
+  # Low Cache Hit Rate Alarm
+  LowCacheHitRateAlarm:
+    Type: AWS::CloudWatch::Alarm
+    Properties:
+      AlarmName: Housemate-Redis-LowCacheHitRate
+      AlarmDescription: Alert when cache hit rate falls below 70%
+      Metrics:
+        - Id: hits
+          ReturnData: false
+          MetricStat:
+            Metric:
+              Namespace: AWS/ElastiCache
+              MetricName: CacheHits
+            Period: 300
+            Stat: Sum
+        - Id: misses
+          ReturnData: false
+          MetricStat:
+            Metric:
+              Namespace: AWS/ElastiCache
+              MetricName: CacheMisses
+            Period: 300
+            Stat: Sum
+        - Id: hitRate
+          Expression: hits / (hits + misses) * 100
+          Label: Cache Hit Rate (%)
+      EvaluationPeriods: 2
+      Threshold: 70
+      ComparisonOperator: LessThanThreshold
+      TreatMissingData: notBreaching
+      AlarmActions:
+        - !Ref AlertSNSTopic
+
+  # Database High CPU Alarm
+  DatabaseCPUAlarm:
+    Type: AWS::CloudWatch::Alarm
+    Properties:
+      AlarmName: Housemate-DB-HighCPU
+      AlarmDescription: Alert when database CPU exceeds 80% for 10 minutes
+      MetricName: CPUUtilization
+      Namespace: AWS/RDS
+      Statistic: Average
+      Period: 600
+      EvaluationPeriods: 1
+      Threshold: 80
+      ComparisonOperator: GreaterThanThreshold
+      TreatMissingData: notBreaching
+      AlarmActions:
+        - !Ref AlertSNSTopic
+
+  # Low Freeable Memory Alarm (RDS)
+  LowFreeableMemoryAlarm:
+    Type: AWS::CloudWatch::Alarm
+    Properties:
+      AlarmName: Housemate-DB-LowMemory
+      AlarmDescription: Alert when freeable memory falls below 500MB
+      MetricName: FreeableMemory
+      Namespace: AWS/RDS
+      Statistic: Average
+      Period: 300
+      EvaluationPeriods: 2
+      Threshold: 524288000  # 500MB in bytes
+      ComparisonOperator: LessThanThreshold
+      TreatMissingData: notBreaching
+      AlarmActions:
+        - !Ref AlertSNSTopic
+
+  # SNS Topic for Alerts
+  AlertSNSTopic:
+    Type: AWS::SNS::Topic
+    Properties:
+      TopicName: Housemate-API-Alerts
+      DisplayName: Housemate API Monitoring Alerts
+      Subscription:
+        - Endpoint: alerts@housemate.com  # Replace with actual email
+          Protocol: email
+
+Outputs:
+  AlertTopicArn:
+    Description: ARN of the SNS topic for alerts
+    Value: !Ref AlertSNSTopic
+    Export:
+      Name: Housemate-AlertTopicArn

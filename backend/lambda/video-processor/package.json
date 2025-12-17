@@ -1,0 +1,13 @@
+{
+  "name": "video-processor-lambda",
+  "version": "1.0.0",
+  "description": "AWS Lambda function for video compression",
+  "main": "index.js",
+  "dependencies": {
+    "aws-sdk": "^2.1400.0",
+    "pg": "^8.11.0"
+  },
+  "scripts": {
+    "package": "zip -r function.zip index.js node_modules/"
+  }
+}
